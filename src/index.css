@@ -21,7 +21,8 @@
   }
 
   /* O container do relatório ocupa 100% sem sombras de tela */
-  #printable-report-area {
+  #printable-report-area,
+  #printable-sector-report {
     display: block !important;
     position: static !important;
     width: 100% !important;
@@ -31,6 +32,10 @@
     border: none !important;
     box-shadow: none !important;
     background: white !important;
+  }
+
+  #printable-sector-report.hidden {
+    display: none !important;
   }
 
   /* Evita quebras indesejadas no meio de uma linha de tabela ou card */

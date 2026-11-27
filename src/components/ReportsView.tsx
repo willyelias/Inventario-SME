@@ -72,6 +72,12 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
   const [filterTermo, setFilterTermo] = useState<ReportTermo>('TODOS');
   const [searchTerm, setSearchTerm] = useState('');
 
+  // Sector display state in Charts tab
+  const [sectorSearch, setSectorSearch] = useState('');
+  const [sectorFilterMode, setSectorFilterMode] = useState<'all' | 'top12'>('all');
+  const [expandedSector, setExpandedSector] = useState<string | null>(null);
+  const [isPrintingSectorReport, setIsPrintingSectorReport] = useState(false);
+
   // Manually excluded item IDs (allows user to remove specific rows from print preview)
   const [excludedItemIds, setExcludedItemIds] = useState<Set<string>>(new Set());
 
@@ -159,6 +165,30 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
     };
   }, [items]);
 
+  // Group equipment by sector for interactive details
+  const itemsBySector = useMemo(() => {
+    const map: Record<string, InventoryItem[]> = {};
+    items.forEach((i) => {
+      const s = (i.setor || 'NÃO INFORMADO').trim().toUpperCase();
+      if (!map[s]) map[s] = [];
+      map[s].push(i);
+    });
+    return map;
+  }, [items]);
+
+  // Filtered sectors list for Charts tab
+  const displayedSetores = useMemo(() => {
+    let list = stats.topSetores;
+    if (sectorSearch.trim()) {
+      const q = sectorSearch.toLowerCase();
+      list = list.filter((s) => s.name.toLowerCase().includes(q));
+    }
+    if (sectorFilterMode === 'top12') {
+      return list.slice(0, 12);
+    }
+    return list;
+  }, [stats.topSetores, sectorSearch, sectorFilterMode]);
+
   // Filtered Items for Print Preview
   const printableItems = useMemo(() => {
     return items.filter((item) => {
@@ -228,6 +258,22 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
   // Trigger Native Print Dialog
   const handlePrint = () => {
     window.print();
+  };
+
+  // Print Dedicated Sector Report
+  const handlePrintSectorReport = () => {
+    setIsPrintingSectorReport(true);
+    const handleAfterPrint = () => {
+      setIsPrintingSectorReport(false);
+      window.removeEventListener('afterprint', handleAfterPrint);
+    };
+    window.addEventListener('afterprint', handleAfterPrint);
+    setTimeout(() => {
+      window.print();
+      setTimeout(() => {
+        setIsPrintingSectorReport(false);
+      }, 1500);
+    }, 150);
   };
 
   // Format cell value according to column key
@@ -436,7 +482,8 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
 
       {/* SUB-TAB 1: GRÁFICOS & ESTATÍSTICAS */}
       {activeSubTab === 'charts' && (
-        <div className="space-y-6 animate-in fade-in duration-300">
+        <>
+          <div className={`${isPrintingSectorReport ? 'no-print' : ''} space-y-6 animate-in fade-in duration-300`}>
           {/* Summary KPIs */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
             <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
@@ -587,33 +634,114 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
             </div>
           </div>
 
-          {/* Charts Row 2: Top Setores */}
+          {/* Charts Row 2: Setores */}
           <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-slate-100 gap-2">
+            <div className="flex flex-col md:flex-row md:items-center justify-between pb-3 border-b border-slate-100 gap-3">
               <div>
-                <h3 className="font-bold text-sm sm:text-base text-slate-900">Equipamentos por Setor (Top Setores)</h3>
-                <p className="text-xs text-slate-500">Concentração de computadores e impressoras nas secretarias e departamentos</p>
+                <h3 className="font-bold text-sm sm:text-base text-slate-900 flex items-center gap-2">
+                  <Building2 className="w-4 h-4 text-indigo-600" />
+                  Equipamentos por Setor
+                </h3>
+                <p className="text-xs text-slate-500">
+                  Distribuição e relação de computadores e impressoras em todas as secretarias e departamentos
+                </p>
               </div>
-              <span className="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-700 w-fit">
-                {stats.topSetores.length} setores mapeados
-              </span>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {/* Dedicated Print Button for Sector Report */}
+                <button
+                  type="button"
+                  onClick={handlePrintSectorReport}
+                  className="flex items-center gap-1.5 px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-lg text-xs font-bold shadow-xs transition-all active:scale-95 cursor-pointer shrink-0"
+                  title="Imprimir relatório consolidado de equipamentos por setor"
+                >
+                  <Printer className="w-3.5 h-3.5" />
+                  <span>Imprimir Este Relatório</span>
+                </button>
+
+                {/* Search input */}
+                <div className="relative w-full sm:w-48 md:w-56">
+                  <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+                  <input
+                    type="text"
+                    value={sectorSearch}
+                    onChange={(e) => setSectorSearch(e.target.value)}
+                    placeholder="Filtrar setor..."
+                    className="w-full pl-8 pr-7 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all"
+                  />
+                  {sectorSearch && (
+                    <button
+                      type="button"
+                      onClick={() => setSectorSearch('')}
+                      className="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-0.5 cursor-pointer"
+                      title="Limpar busca"
+                    >
+                      <X className="w-3 h-3" />
+                    </button>
+                  )}
+                </div>
+
+                {/* Mode selector */}
+                <div className="inline-flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+                  <button
+                    type="button"
+                    onClick={() => setSectorFilterMode('all')}
+                    className={`px-2.5 py-1 rounded-md font-medium transition-all cursor-pointer ${
+                      sectorFilterMode === 'all'
+                        ? 'bg-white text-indigo-700 shadow-xs font-bold'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    Todos ({stats.topSetores.length})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setSectorFilterMode('top12')}
+                    className={`px-2.5 py-1 rounded-md font-medium transition-all cursor-pointer ${
+                      sectorFilterMode === 'top12'
+                        ? 'bg-white text-indigo-700 shadow-xs font-bold'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    Top 12
+                  </button>
+                </div>
+              </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 pt-4">
-              {stats.topSetores.slice(0, 12).map((setor, idx) => {
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 pt-4">
+              {displayedSetores.map((setor, idx) => {
                 const maxCount = stats.topSetores[0]?.total || 1;
                 const percentOfMax = Math.round((setor.total / maxCount) * 100);
+                const isExpanded = expandedSector === setor.name;
+                const sectorItems = itemsBySector[setor.name] || [];
 
                 return (
-                  <div key={setor.name} className="space-y-1.5 p-2 rounded-xl hover:bg-slate-50 transition-colors">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="font-bold text-slate-800 flex items-center gap-1.5">
-                        <span className="w-5 h-5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-bold flex items-center justify-center">
+                  <div
+                    key={setor.name}
+                    className={`space-y-1.5 p-2.5 rounded-xl border transition-all ${
+                      isExpanded
+                        ? 'bg-indigo-50/40 border-indigo-200 shadow-xs md:col-span-2'
+                        : 'bg-white border-transparent hover:border-slate-200 hover:bg-slate-50/80'
+                    }`}
+                  >
+                    <div
+                      onClick={() => setExpandedSector(isExpanded ? null : setor.name)}
+                      className="flex items-center justify-between text-xs cursor-pointer select-none group"
+                      title="Clique para ver os equipamentos deste setor"
+                    >
+                      <span className="font-bold text-slate-800 flex items-center gap-1.5 min-w-0">
+                        <span className="w-5 h-5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-bold flex items-center justify-center shrink-0">
                           {idx + 1}
                         </span>
-                        {setor.name}
+                        <span className="group-hover:text-indigo-600 transition-colors truncate">{setor.name}</span>
+                        {isExpanded ? (
+                          <ChevronUp className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
+                        ) : (
+                          <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-600 shrink-0 opacity-60" />
+                        )}
                       </span>
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center gap-2 shrink-0">
                         <span className="text-[11px] text-blue-600 font-medium">{setor.pcs} PCs</span>
                         {setor.imp > 0 && (
                           <span className="text-[11px] text-purple-600 font-medium">{setor.imp} Imp</span>
@@ -623,16 +751,94 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
                         </span>
                       </div>
                     </div>
-                    <div className="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
                       <div
                         className="h-full bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 rounded-full transition-all duration-700"
                         style={{ width: `${percentOfMax}%` }}
                       />
                     </div>
+
+                    {/* Expandable equipment list for this sector */}
+                    {isExpanded && (
+                      <div className="mt-3 pt-3 border-t border-indigo-100/80 space-y-2">
+                        <div className="flex items-center justify-between text-[11px] text-indigo-900 font-semibold px-1">
+                          <span>Equipamentos cadastrados ({sectorItems.length}):</span>
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setFilterSetor(setor.name);
+                              setActiveSubTab('print');
+                            }}
+                            className="text-indigo-600 hover:text-indigo-800 hover:underline font-bold flex items-center gap-1 cursor-pointer"
+                          >
+                            Abrir no relatório customizado →
+                          </button>
+                        </div>
+                        <div className="max-h-60 overflow-y-auto space-y-1.5 pr-1">
+                          {sectorItems.map((item) => {
+                            const isPrinter = isPrinterItem(item);
+                            return (
+                              <div
+                                key={item.id}
+                                className="flex items-center justify-between text-xs bg-white p-2 rounded-lg border border-slate-200/80 hover:border-indigo-300 transition-colors"
+                              >
+                                <div className="flex items-center gap-2 min-w-0">
+                                  <span
+                                    className={`p-1 rounded-md shrink-0 ${
+                                      isPrinter
+                                        ? 'bg-purple-100 text-purple-700'
+                                        : 'bg-blue-100 text-blue-700'
+                                    }`}
+                                  >
+                                    {isPrinter ? <Printer className="w-3.5 h-3.5" /> : <Monitor className="w-3.5 h-3.5" />}
+                                  </span>
+                                  <div className="min-w-0">
+                                    <p className="font-bold text-slate-800 truncate">
+                                      {item.nome || (isPrinter ? 'Impressora' : 'Computador')}
+                                      {item.sala && (
+                                        <span className="text-[10px] text-slate-400 font-normal ml-1.5">
+                                          (Sala {item.sala})
+                                        </span>
+                                      )}
+                                    </p>
+                                    <p className="text-[11px] text-slate-500 truncate">
+                                      {item.marca} {item.modelo} • Serial: {item.serial || '-'}
+                                      {item.responsavel && item.responsavel !== '-' && (
+                                        <span className="text-slate-600"> • Resp: {item.responsavel}</span>
+                                      )}
+                                    </p>
+                                  </div>
+                                </div>
+                                <div className="flex items-center gap-2 shrink-0 text-[11px]">
+                                  {!isPrinter && (
+                                    <span
+                                      className={`px-1.5 py-0.5 rounded text-[10px] font-bold ${
+                                        item.termoAssinado === 'SIM'
+                                          ? 'bg-emerald-100 text-emerald-800'
+                                          : 'bg-rose-100 text-rose-800'
+                                      }`}
+                                    >
+                                      Termo: {item.termoAssinado || 'NÃO'}
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 );
               })}
             </div>
+
+            {displayedSetores.length === 0 && (
+              <div className="text-center py-8 text-slate-400 text-xs">
+                Nenhum setor encontrado para &quot;{sectorSearch}&quot;.
+              </div>
+            )}
           </div>
 
           {/* Quick Action to Print & Export */}
@@ -666,7 +872,184 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
             </div>
           </div>
         </div>
-      )}
+
+        {/* Printable Sector Report Container (Printed when isPrintingSectorReport is true) */}
+        <div
+          id="printable-sector-report"
+          className={isPrintingSectorReport ? 'block bg-white text-slate-900 p-6 max-w-5xl mx-auto' : 'hidden'}
+        >
+          {/* Official Document Header */}
+          <div className="border-b-2 border-slate-900 pb-4 mb-4">
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex items-center gap-3">
+                <div className="w-12 h-12 rounded-xl bg-slate-900 text-white flex items-center justify-center font-black text-xl shrink-0 print:border print:border-black">
+                  SME
+                </div>
+                <div>
+                  <h1 className="text-base sm:text-lg font-black text-slate-900 uppercase tracking-tight leading-tight">
+                    PREFEITURA MUNICIPAL DO NATAL
+                  </h1>
+                  <p className="text-xs font-bold text-slate-700">
+                    SECRETARIA MUNICIPAL DE EDUCAÇÃO — SME
+                  </p>
+                  <p className="text-[11px] text-slate-500">
+                    DEPARTAMENTO DE TECNOLOGIA DA INFORMAÇÃO • INVENTÁRIO PATRIMONIAL
+                  </p>
+                </div>
+              </div>
+
+              <div className="text-right text-[11px] text-slate-600 shrink-0">
+                <span className="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-bold text-[10px] uppercase border border-slate-300 mb-1">
+                  Documento Oficial
+                </span>
+                <p className="font-bold text-slate-900">
+                  Emissão: {new Date().toLocaleDateString('pt-BR')} às {new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}
+                </p>
+                <p className="text-slate-500">
+                  Abrangência: <strong>{sectorFilterMode === 'top12' ? 'Top 12 Setores' : 'Todos os Setores (Geral)'}</strong>
+                </p>
+                {sectorSearch.trim() && (
+                  <p className="text-indigo-800 font-bold">
+                    Filtro ativo: "{sectorSearch}"
+                  </p>
+                )}
+              </div>
+            </div>
+
+            <div className="mt-4 pt-3 border-t border-slate-200">
+              <h2 className="text-sm font-black text-slate-900 uppercase tracking-wider">
+                RELATÓRIO CONSOLIDADO: DISTRIBUIÇÃO DE EQUIPAMENTOS POR SETOR
+              </h2>
+              <p className="text-xs text-slate-600">
+                Levantamento quantitativo de computadores (desktops/minipros) e impressoras alocados nas secretarias e departamentos
+              </p>
+            </div>
+          </div>
+
+          {/* Metric Summary Cards */}
+          <div className="grid grid-cols-4 gap-3 mb-4 print:border-b print:border-slate-300 print:pb-3">
+            <div className="p-2.5 border border-slate-300 rounded-lg bg-slate-50 text-center">
+              <span className="text-[10px] uppercase font-bold text-slate-500 block">Setores Listados</span>
+              <span className="text-base font-black text-slate-900">{displayedSetores.length}</span>
+            </div>
+            <div className="p-2.5 border border-slate-300 rounded-lg bg-slate-50 text-center">
+              <span className="text-[10px] uppercase font-bold text-blue-700 block">Computadores (PCs)</span>
+              <span className="text-base font-black text-blue-900">
+                {displayedSetores.reduce((acc, s) => acc + s.pcs, 0)}
+              </span>
+            </div>
+            <div className="p-2.5 border border-slate-300 rounded-lg bg-slate-50 text-center">
+              <span className="text-[10px] uppercase font-bold text-purple-700 block">Impressoras</span>
+              <span className="text-base font-black text-purple-900">
+                {displayedSetores.reduce((acc, s) => acc + s.imp, 0)}
+              </span>
+            </div>
+            <div className="p-2.5 border border-slate-300 rounded-lg bg-slate-50 text-center">
+              <span className="text-[10px] uppercase font-bold text-slate-700 block">Total de Ativos</span>
+              <span className="text-base font-black text-slate-900">
+                {displayedSetores.reduce((acc, s) => acc + s.total, 0)}
+              </span>
+            </div>
+          </div>
+
+          {/* Sector Distribution Table */}
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-[11px] border-collapse">
+              <thead>
+                <tr className="border-y-2 border-slate-900 bg-slate-100 text-slate-900 font-bold uppercase text-[10px]">
+                  <th className="py-2 px-2 text-center w-10">#</th>
+                  <th className="py-2 px-3">Setor / Secretaria / Departamento</th>
+                  <th className="py-2 px-3 text-center w-28">Computadores</th>
+                  <th className="py-2 px-3 text-center w-24">Impressoras</th>
+                  <th className="py-2 px-3 text-center w-28">Total de Ativos</th>
+                  <th className="py-2 px-3 text-right w-24">% do Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                {displayedSetores.map((setor, idx) => {
+                  const percentOfTotal = stats.total > 0
+                    ? ((setor.total / stats.total) * 100).toFixed(1)
+                    : '0.0';
+                  return (
+                    <tr
+                      key={setor.name}
+                      className="border-b border-slate-200 even:bg-slate-50/70 text-slate-800"
+                    >
+                      <td className="py-1.5 px-2 text-center font-bold text-slate-500 text-[10px]">
+                        {idx + 1}
+                      </td>
+                      <td className="py-1.5 px-3 font-bold text-slate-900">
+                        {setor.name}
+                      </td>
+                      <td className="py-1.5 px-3 text-center text-blue-800 font-semibold">
+                        {setor.pcs}
+                      </td>
+                      <td className="py-1.5 px-3 text-center text-purple-800 font-semibold">
+                        {setor.imp > 0 ? setor.imp : '-'}
+                      </td>
+                      <td className="py-1.5 px-3 text-center font-black text-slate-900 bg-slate-100/50">
+                        {setor.total}
+                      </td>
+                      <td className="py-1.5 px-3 text-right font-medium text-slate-600">
+                        {percentOfTotal}%
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+              <tfoot>
+                <tr className="border-t-2 border-b-2 border-slate-900 bg-slate-100 font-bold text-slate-900 text-[11px]">
+                  <td colSpan={2} className="py-2 px-3 text-left uppercase">
+                    Total Consolidado ({displayedSetores.length} setores listados)
+                  </td>
+                  <td className="py-2 px-3 text-center text-blue-900 font-black">
+                    {displayedSetores.reduce((acc, s) => acc + s.pcs, 0)} PCs
+                  </td>
+                  <td className="py-2 px-3 text-center text-purple-900 font-black">
+                    {displayedSetores.reduce((acc, s) => acc + s.imp, 0)} Imp
+                  </td>
+                  <td className="py-2 px-3 text-center font-black text-slate-900 bg-slate-200/60">
+                    {displayedSetores.reduce((acc, s) => acc + s.total, 0)}
+                  </td>
+                  <td className="py-2 px-3 text-right font-black text-slate-900">
+                    {stats.total > 0
+                      ? (
+                          (displayedSetores.reduce((acc, s) => acc + s.total, 0) / stats.total) *
+                          100
+                        ).toFixed(1)
+                      : '0.0'}%
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          {/* Administrative Observations */}
+          <div className="mt-4 p-3 bg-slate-50 border border-slate-200 rounded-lg text-[10px] text-slate-600 space-y-1">
+            <p>
+              <strong>Nota Metodológica:</strong> Quantitativo apurado com base no cadastramento patrimonial de equipamentos de informática ativos da Secretaria Municipal de Educação de Natal.
+            </p>
+            <p>
+              O parque total cadastrado compreende <strong>{stats.computadores} computadores</strong> (desktops e minipros) e <strong>{stats.impressoras} impressoras</strong>, totalizando <strong>{stats.total} ativos</strong> distribuídos em <strong>{stats.topSetores.length} setores</strong> mapeados.
+            </p>
+          </div>
+
+          {/* Dual Signature Block */}
+          <div className="mt-8 pt-6 border-t border-slate-300 grid grid-cols-2 gap-8 text-center text-xs print-avoid-break">
+            <div className="space-y-1">
+              <div className="border-b border-slate-800 w-4/5 mx-auto mb-1.5" />
+              <p className="font-bold text-slate-900">Responsável pela Emissão / Conferência</p>
+              <p className="text-[10px] text-slate-500">Equipe de Suporte e Infraestrutura — DTI/SME</p>
+            </div>
+            <div className="space-y-1">
+              <div className="border-b border-slate-800 w-4/5 mx-auto mb-1.5" />
+              <p className="font-bold text-slate-900">Coordenação de Tecnologia da Informação</p>
+              <p className="text-[10px] text-slate-500">Secretaria Municipal de Educação — SME Natal</p>
+            </div>
+          </div>
+        </div>
+      </>
+    )}
 
       {/* SUB-TAB 2: RELATÓRIO CUSTOMIZÁVEL & IMPRESSÃO WYSIWYG */}
       {activeSubTab === 'print' && (
