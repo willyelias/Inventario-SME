@@ -50,8 +50,8 @@ import {
   isPrinterItem
 } from './utils/inventoryValidation';
 
-const CURRENT_DATA_VERSION = 'v4_2026_11_16';
-const STORAGE_KEY_ITEMS = 'inventario_ti_items_v4';
+const CURRENT_DATA_VERSION = 'v5_2026_11_30';
+const STORAGE_KEY_ITEMS = 'inventario_ti_items_v5';
 const STORAGE_KEY_DATA_VERSION = 'inventario_ti_data_version';
 const STORAGE_KEY_CONFIG = 'inventario_ti_sheets_config_v1';
 
