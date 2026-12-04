@@ -6,9 +6,51 @@
  * 3. SessionStorage persistence for active sessions
  */
 
-const ADMIN_SALT = 'sme_inventario_salt_2026';
-const ADMIN_HASH = 'f10d9af914021c67fe8de45dd0a85c62c9bbf8a36761b595ed6032f3d67edaa1';
+// Credenciais vêm de variáveis de ambiente (VITE_*). Apenas o HASH é armazenado, nunca a senha.
+const ADMIN_USER = ((import.meta.env.VITE_ADMIN_USER as string) || 'admin').toLowerCase();
+const ADMIN_SALT = (import.meta.env.VITE_ADMIN_AUTH_SALT as string) || 'sme_inventario_salt_2026';
+const ADMIN_HASH =
+  (import.meta.env.VITE_ADMIN_AUTH_HASH as string) ||
+  'dee2c0fc52c43f273d4669aa56e8a90cfb0612bfcdd7c7448de2f43c3171a514';
 const SESSION_KEY = 'inventario_sme_admin_session';
+const ATTEMPTS_KEY = 'inventario_sme_admin_attempts';
+const MAX_ATTEMPTS = 5;
+const LOCKOUT_MS = 60 * 1000;
+
+function getLockRemainingMs(): number {
+  try {
+    const raw = sessionStorage.getItem(ATTEMPTS_KEY);
+    if (!raw) return 0;
+    const { count, lockedUntil } = JSON.parse(raw);
+    if (count >= MAX_ATTEMPTS && lockedUntil > Date.now()) return lockedUntil - Date.now();
+    if (lockedUntil && lockedUntil <= Date.now()) sessionStorage.removeItem(ATTEMPTS_KEY);
+  } catch {
+    // no-op
+  }
+  return 0;
+}
+
+function registerFailedAttempt(): void {
+  try {
+    const raw = sessionStorage.getItem(ATTEMPTS_KEY);
+    const prev = raw ? JSON.parse(raw) : { count: 0 };
+    const count = (prev.count || 0) + 1;
+    sessionStorage.setItem(
+      ATTEMPTS_KEY,
+      JSON.stringify({ count, lockedUntil: count >= MAX_ATTEMPTS ? Date.now() + LOCKOUT_MS : 0 })
+    );
+  } catch {
+    // no-op
+  }
+}
+
+// Comparação em tempo constante para evitar timing side-channel
+function safeEqual(a: string, b: string): boolean {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
 
 export interface AdminSession {
   user: string;
@@ -133,7 +175,7 @@ export function isAdminAuthenticated(): boolean {
       sessionStorage.removeItem(SESSION_KEY);
       return false;
     }
-    return session.user === 'admin';
+    return session.user === ADMIN_USER;
   } catch {
     return false;
   }
@@ -148,22 +190,24 @@ export async function authenticateAdmin(user: string, pass: string): Promise<boo
   const cleanPass = (pass || '').trim();
 
   if (!cleanUser || !cleanPass) return false;
+  if (getLockRemainingMs() > 0) return false;
 
-  // Check 1: Direct comparison (failsafe against any crypto/browser restriction)
-  const isDirectMatch = cleanUser === 'admin' && cleanPass === 'bEm151258@$1';
-
-  // Check 2: Hash comparison
   let isHashMatch = false;
   try {
     const hash = await computeHash(cleanUser, cleanPass);
-    isHashMatch = hash === ADMIN_HASH;
-  } catch (err) {
-    console.warn('Aviso no cálculo de hash:', err);
+    isHashMatch = cleanUser === ADMIN_USER && safeEqual(hash, ADMIN_HASH);
+  } catch {
+    // erro de hash => nega acesso
   }
 
-  if (isDirectMatch || isHashMatch) {
+  if (isHashMatch) {
+    try {
+      sessionStorage.removeItem(ATTEMPTS_KEY);
+    } catch {
+      // no-op
+    }
     const session: AdminSession = {
-      user: 'admin',
+      user: ADMIN_USER,
       loggedAt: Date.now()
     };
     try {
@@ -174,6 +218,7 @@ export async function authenticateAdmin(user: string, pass: string): Promise<boo
     return true;
   }
 
+  registerFailedAttempt();
   return false;
 }
 

@@ -15,6 +15,7 @@ import {
   Info
 } from 'lucide-react';
 import { GoogleSheetConfig, SyncStatus } from '../types/inventory';
+import { sanitizeExternalUrl } from '../utils/security';
 
 interface GoogleSheetsConfigModalProps {
   isOpen: boolean;
@@ -194,7 +195,7 @@ export const GoogleSheetsConfigModal: React.FC<GoogleSheetsConfigModalProps> = (
                   </p>
                 </div>
                 <a
-                  href={config.spreadsheetUrl}
+                  href={sanitizeExternalUrl(config.spreadsheetUrl, ['google.com']) || '#'}
                   target="_blank"
                   rel="noreferrer"
                   className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 shadow-sm transition-colors"

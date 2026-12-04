@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { InventoryItem } from '../types/inventory';
 import { hasPendingInfo, getPendingFields, isPrinterItem } from '../utils/inventoryValidation';
+import { sanitizeImageDataUrl } from '../utils/security';
 import {
   X,
   Edit2,
@@ -377,7 +378,7 @@ export const ItemDetailsModal: React.FC<ItemDetailsModalProps> = ({
             </div>
 
             {/* Signature preview if collected */}
-            {item.signatureDataUrl && (
+            {sanitizeImageDataUrl(item.signatureDataUrl) && (
               <div className="mt-3 p-3 bg-emerald-50/60 rounded-xl border border-emerald-200">
                 <span className="text-xs font-bold text-emerald-900 flex items-center gap-1.5 mb-2">
                   <FileCheck className="w-4 h-4 text-emerald-600" />
@@ -385,7 +386,7 @@ export const ItemDetailsModal: React.FC<ItemDetailsModalProps> = ({
                 </span>
                 <div className="bg-white rounded-lg p-2 border border-emerald-100 flex items-center justify-center max-h-28 overflow-hidden">
                   <img
-                    src={item.signatureDataUrl}
+                    src={sanitizeImageDataUrl(item.signatureDataUrl) || ''}
                     alt="Assinatura"
                     className="max-h-24 object-contain"
                   />

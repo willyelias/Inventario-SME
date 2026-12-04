@@ -18,6 +18,7 @@ import {
 import { InventoryItem } from '../types/inventory';
 import { COMMON_OPTIONS } from '../data/initialData';
 import { getPendingFields } from '../utils/inventoryValidation';
+import { sanitizeImageDataUrl } from '../utils/security';
 import { BarcodeScannerModal } from './BarcodeScannerModal';
 import { SignatureModal } from './SignatureModal';
 
@@ -154,7 +155,7 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
       funcao: formData.funcao?.trim().toUpperCase() || '',
       termoAssinado: formData.termoAssinado || 'NÃO',
       observacoes: formData.observacoes?.trim() || '',
-      signatureDataUrl: formData.signatureDataUrl,
+      signatureDataUrl: sanitizeImageDataUrl(formData.signatureDataUrl) || '',
       syncedToGoogleSheet: false,
       createdAt: initialItem?.createdAt || new Date().toISOString(),
       updatedAt: new Date().toLocaleString('pt-BR')
@@ -742,7 +743,7 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
               {formData.signatureDataUrl ? (
                 <div className="flex items-center gap-2">
                   <img
-                    src={formData.signatureDataUrl}
+                    src={sanitizeImageDataUrl(formData.signatureDataUrl) || ''}
                     alt="Assinatura"
                     className="h-9 max-w-[120px] object-contain border border-slate-200 rounded bg-slate-50 p-0.5"
                   />

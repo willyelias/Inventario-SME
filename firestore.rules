@@ -22,7 +22,24 @@ service cloud.firestore {
         && (!('marca' in data) || (data.marca is string && data.marca.size() <= 100))
         && (!('modelo' in data) || (data.modelo is string && data.modelo.size() <= 100))
         && (!('responsavel' in data) || (data.responsavel is string && data.responsavel.size() <= 200))
-        && (!('observacoes' in data) || (data.observacoes is string && data.observacoes.size() <= 2000));
+        && (!('observacoes' in data) || (data.observacoes is string && data.observacoes.size() <= 2000))
+        && (!('signatureDataUrl' in data) || (
+          data.signatureDataUrl is string &&
+          data.signatureDataUrl.size() <= 300000 &&
+          (data.signatureDataUrl == '' || data.signatureDataUrl.matches('^data:image/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$'))
+        ));
+    }
+
+    function isValidGoogleSheetsSettings(data) {
+      return data.keys().hasOnly(['spreadsheetId', 'spreadsheetTitle', 'sheetName', 'spreadsheetUrl', 'autoSync', 'lastSyncedAt'])
+        && (!('spreadsheetId' in data) || (data.spreadsheetId is string && data.spreadsheetId.size() <= 200))
+        && (!('spreadsheetTitle' in data) || (data.spreadsheetTitle is string && data.spreadsheetTitle.size() <= 200))
+        && (!('sheetName' in data) || (data.sheetName is string && data.sheetName.size() <= 100))
+        && (!('spreadsheetUrl' in data) || (
+          data.spreadsheetUrl is string &&
+          data.spreadsheetUrl.size() <= 500 &&
+          data.spreadsheetUrl.matches('^https://(docs|drive)\\.google\\.com/.*$')
+        ));
     }
 
     // Default deny all
@@ -31,21 +48,22 @@ service cloud.firestore {
     }
 
     // Inventory items collection:
-    // Structural schema validation on create and update to prevent payload injection
+    // Schema validation on create/update. NOTE: o login de admin é client-side; para restringir
+    // escrita de fato, migrar para Firebase Auth e adicionar isSignedIn() aqui (ver relatório).
     match /inventory/{itemId} {
       allow read: if true;
       allow create: if isValidId(itemId) && isValidInventory(incoming());
       allow update: if isValidId(itemId) && isValidInventory(incoming());
-      allow delete: if (isSignedIn() || isValidId(itemId));
+      allow delete: if isValidId(itemId);
     }
 
     // Settings collection:
-    // Strictly limited to whitelisted setting identifiers and whitelisted field keys
+    // Limited to whitelisted setting identifiers and validated schemas
     match /settings/{settingId} {
       allow read: if true;
       allow write: if isValidId(settingId) && (
         (settingId == 'datasetVersion' && incoming().keys().hasOnly(['version', 'updatedAt'])) ||
-        (settingId == 'googleSheets' && incoming().keys().hasOnly(['spreadsheetId', 'spreadsheetTitle', 'sheetName', 'spreadsheetUrl', 'autoSync', 'lastSyncedAt']))
+        (settingId == 'googleSheets' && isValidGoogleSheetsSettings(incoming()))
       );
     }
   }

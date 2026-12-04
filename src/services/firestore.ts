@@ -194,7 +194,7 @@ export async function getDatasetVersionFirestore(): Promise<string | null> {
     }
     return null;
   } catch (error) {
-    console.warn('Erro ao obter versão do dataset:', error);
+    if (import.meta.env.DEV) console.warn('Erro ao obter versão do dataset:', error);
     return null;
   }
 }
@@ -204,6 +204,6 @@ export async function setDatasetVersionFirestore(version: string): Promise<void>
   try {
     await setDoc(doc(db, 'settings', 'datasetVersion'), { version, updatedAt: new Date().toISOString() }, { merge: true });
   } catch (error) {
-    console.warn('Erro ao atualizar versão do dataset:', error);
+    if (import.meta.env.DEV) console.warn('Erro ao atualizar versão do dataset:', error);
   }
 }

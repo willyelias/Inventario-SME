@@ -1,7 +1,7 @@
 import { InventoryItem } from '../types/inventory';
 import * as XLSX from 'xlsx';
 import { isPrinterItem } from '../utils/inventoryValidation';
-import { sanitizeCellValue } from '../utils/security';
+import { sanitizeCellValue, sanitizeExternalUrl } from '../utils/security';
 
 export const INVENTORY_HEADERS = [
   '#',
@@ -527,7 +527,9 @@ export async function fetchSpreadsheetMetadata(
   const data = await response.json();
   const title = data.properties?.title || 'Planilha de Inventário';
   const sheets = (data.sheets || []).map((s: any) => s.properties?.title || 'Sheet1');
-  const spreadsheetUrl = data.spreadsheetUrl || `https://docs.google.com/spreadsheets/d/${safeId}/edit`;
+  const spreadsheetUrl =
+    sanitizeExternalUrl(data.spreadsheetUrl, ['google.com']) ||
+    `https://docs.google.com/spreadsheets/d/${safeId}/edit`;
 
   return { title, sheets, spreadsheetUrl };
 }
