@@ -48,20 +48,19 @@ service cloud.firestore {
     }
 
     // Inventory items collection:
-    // Schema validation on create/update. NOTE: o login de admin é client-side; para restringir
-    // escrita de fato, migrar para Firebase Auth e adicionar isSignedIn() aqui (ver relatório).
+    // Read-only for public viewers; write/delete strictly require Firebase Auth + schema validation
     match /inventory/{itemId} {
       allow read: if true;
-      allow create: if isValidId(itemId) && isValidInventory(incoming());
-      allow update: if isValidId(itemId) && isValidInventory(incoming());
-      allow delete: if isValidId(itemId);
+      allow create: if isSignedIn() && isValidId(itemId) && isValidInventory(incoming());
+      allow update: if isSignedIn() && isValidId(itemId) && isValidInventory(incoming());
+      allow delete: if isSignedIn() && isValidId(itemId);
     }
 
     // Settings collection:
-    // Limited to whitelisted setting identifiers and validated schemas
+    // Strictly limited to authenticated users, whitelisted identifiers, and validated schemas
     match /settings/{settingId} {
       allow read: if true;
-      allow write: if isValidId(settingId) && (
+      allow write: if isSignedIn() && isValidId(settingId) && (
         (settingId == 'datasetVersion' && incoming().keys().hasOnly(['version', 'updatedAt'])) ||
         (settingId == 'googleSheets' && isValidGoogleSheetsSettings(incoming()))
       );

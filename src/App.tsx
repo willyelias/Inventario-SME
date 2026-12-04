@@ -7,7 +7,8 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { doc, getDocFromServer } from 'firebase/firestore';
 import { InventoryItem, GoogleSheetConfig, SyncStatus } from './types/inventory';
 import { INITIAL_INVENTORY_ITEMS } from './data/initialData';
-import { getAccessToken } from './services/firebaseAuth';
+import { onAuthStateChanged } from 'firebase/auth';
+import { getAccessToken, auth } from './services/firebaseAuth';
 import {
   db,
   subscribeToInventory,
@@ -129,8 +130,15 @@ export default function App() {
   const [isQuickSignatureOpen, setIsQuickSignatureOpen] = useState(false);
   const [quickSignItem, setQuickSignItem] = useState<InventoryItem | null>(null);
 
-  // Admin Authentication State
+  // Admin Authentication State (synced with Firebase Auth)
   const [isAdminLoggedIn, setIsAdminLoggedIn] = useState<boolean>(() => isAdminAuthenticated());
+
+  useEffect(() => {
+    const unsubscribeAuth = onAuthStateChanged(auth, (user) => {
+      setIsAdminLoggedIn(Boolean(user));
+    });
+    return () => unsubscribeAuth();
+  }, []);
   const [isAdminLoginModalOpen, setIsAdminLoginModalOpen] = useState<boolean>(false);
   const [pendingAdminAction, setPendingAdminAction] = useState<(() => void) | null>(null);
   const [adminActionDescription, setAdminActionDescription] = useState<string>('');
