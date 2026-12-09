@@ -414,8 +414,8 @@ export default function App() {
       throw new Error('Nenhum dado de inventário encontrado dentro do arquivo Excel selecionado.');
     }
 
-    // 1. Reconciliação inteligente: Atualiza equipamentos existentes e inclui apenas o que faltava
-    const { reconciled, updatedCount, addedCount } = reconcileInventory(items, importedItems);
+    // 1. Reconciliação inteligente: Atualiza apenas equipamentos com alteração real e inclui os novos
+    const { reconciled, processedCount, updatedCount, addedCount } = reconcileInventory(items, importedItems);
 
     // 2. Atualiza estado React imediatamente
     setItems(reconciled);
@@ -423,17 +423,20 @@ export default function App() {
     // 3. Limpa e regrava na nuvem (Firestore) para garantir persistência 100% limpa, sem duplicatas
     await resetInventoryFirestore(reconciled);
 
-    // 4. Notifica com resumo detalhado
+    // 4. Notifica com resumo objetivo apenas do que foi alterado ou incluído
     const compCount = reconciled.filter((i) => !isPrinterItem(i)).length;
     const impCount = reconciled.filter(isPrinterItem);
 
-    showToast(
-      `Planilha processada com sucesso: ${updatedCount} atualizados e ${addedCount} novos incluídos (total: ${reconciled.length} itens sem duplicatas)!`,
-      'success'
-    );
+    const summaryMsg =
+      updatedCount === 0 && addedCount === 0
+        ? `Planilha processada (${processedCount} linhas): nenhuma alteração ou inclusão encontrada (total: ${reconciled.length} itens).`
+        : `Planilha processada (${processedCount} linhas): ${updatedCount} alterado(s) e ${addedCount} novo(s) incluído(s) (total: ${reconciled.length} itens).`;
+
+    showToast(summaryMsg, 'success');
 
     return {
       totalItems: reconciled.length,
+      processedCount,
       updatedCount,
       addedCount,
       computadores: compCount,

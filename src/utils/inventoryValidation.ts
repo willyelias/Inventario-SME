@@ -170,8 +170,10 @@ export function reconcileInventory(
   incomingItems: InventoryItem[]
 ): {
   reconciled: InventoryItem[];
+  processedCount: number;
   updatedCount: number;
   addedCount: number;
+  unchangedCount: number;
 } {
   // 1. Filtrar registros corrompidos/duplicatas antigas (como 'row-*')
   const cleanExisting = deduplicateInventory(
@@ -221,6 +223,28 @@ export function reconcileInventory(
   const finalItems: InventoryItem[] = [];
   let updatedCount = 0;
   let addedCount = 0;
+  let unchangedCount = 0;
+
+  const COMPARE_FIELDS: (keyof InventoryItem)[] = [
+    'setor',
+    'sala',
+    'marca',
+    'modelo',
+    'nome',
+    'serial',
+    'monitor1Serial',
+    'monitor1Marca',
+    'monitor2Serial',
+    'monitor2Marca',
+    'adaptador',
+    'nobreakModelo',
+    'nobreakSerial',
+    'responsavel',
+    'matriculaCpf',
+    'funcao',
+    'termoAssinado',
+    'observacoes'
+  ];
 
   let maxItemNumber = cleanExisting.reduce((max, i) => Math.max(max, i.itemNumber || 0), 0);
 
@@ -278,13 +302,11 @@ export function reconcileInventory(
     }
 
     if (match) {
-      // ATUALIZAÇÃO DO REGISTRO EXISTENTE
+      // ATUALIZAÇÃO DO REGISTRO EXISTENTE (contabiliza apenas se houver mudança real)
       matchedExistingIds.add(match.id);
-      updatedCount++;
 
       const isIncPrinter = isPrinterItem(inc);
-
-      finalItems.push({
+      const merged: InventoryItem = {
         ...match,
         setor: inc.setor || match.setor,
         sala: inc.sala || match.sala,
@@ -305,8 +327,21 @@ export function reconcileInventory(
         termoAssinado: isIncPrinter ? 'NÃO' : (inc.termoAssinado || match.termoAssinado),
         observacoes: inc.observacoes !== undefined ? inc.observacoes : match.observacoes,
         signatureDataUrl: match.signatureDataUrl || inc.signatureDataUrl || '',
-        updatedAt: new Date().toLocaleString('pt-BR')
-      });
+        updatedAt: match.updatedAt
+      };
+
+      const hasChanged = COMPARE_FIELDS.some(
+        (field) => String(match[field] ?? '').trim() !== String(merged[field] ?? '').trim()
+      );
+
+      if (hasChanged) {
+        updatedCount++;
+        merged.updatedAt = new Date().toLocaleString('pt-BR');
+      } else {
+        unchangedCount++;
+      }
+
+      finalItems.push(merged);
     } else {
       // INCLUSÃO DO QUE FALTAVA (NOVO EQUIPAMENTO)
       addedCount++;
@@ -351,7 +386,9 @@ export function reconcileInventory(
 
   return {
     reconciled: orderedItems,
+    processedCount: cleanIncoming.length,
     updatedCount,
-    addedCount
+    addedCount,
+    unchangedCount
   };
 }

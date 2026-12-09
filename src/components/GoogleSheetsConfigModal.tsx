@@ -76,7 +76,9 @@ export const GoogleSheetsConfigModal: React.FC<GoogleSheetsConfigModalProps> = (
     try {
       const stats = await onImportXlsxFile(file);
       const detailMsg = stats?.updatedCount !== undefined
-        ? ` (${stats.updatedCount} registros atualizados, ${stats.addedCount} novos incluídos • Total: ${stats.totalItems} equipamentos sem duplicatas)`
+        ? stats.updatedCount === 0 && stats.addedCount === 0
+          ? ` (${stats.processedCount ?? stats.totalItems} linhas processadas: nenhuma alteração ou inclusão • Total: ${stats.totalItems} equipamentos)`
+          : ` (${stats.processedCount ?? stats.totalItems} linhas processadas: ${stats.updatedCount} alterado(s), ${stats.addedCount} novo(s) • Total: ${stats.totalItems} equipamentos)`
         : '';
       setFeedback({
         type: 'success',
