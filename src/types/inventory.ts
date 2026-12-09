@@ -11,6 +11,8 @@ export interface InventoryItem {
   monitor1Marca: string;
   monitor2Serial: string;
   monitor2Marca: string;
+  monitor3Serial?: string;
+  monitor3Marca?: string;
   adaptador: 'SIM' | 'NÃO';
   nobreakModelo: string;
   nobreakSerial: string;

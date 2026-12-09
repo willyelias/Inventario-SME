@@ -201,7 +201,7 @@ export const ItemDetailsModal: React.FC<ItemDetailsModalProps> = ({
                   <Monitor className="w-3.5 h-3.5" />
                   <span>Monitores & Periféricos</span>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className={`grid grid-cols-1 ${item.monitor3Serial && item.monitor3Serial !== '-' ? 'sm:grid-cols-2' : 'sm:grid-cols-3'} gap-3`}>
                   <div className="bg-slate-50 rounded-xl p-3 border border-slate-100">
                     <span className="text-[11px] text-slate-500 font-medium block">Monitor Principal (1)</span>
                     <p className="font-semibold text-slate-800 text-xs mt-0.5">
@@ -253,6 +253,32 @@ export const ItemDetailsModal: React.FC<ItemDetailsModalProps> = ({
                       )}
                     </div>
                   </div>
+
+                  {item.monitor3Serial && item.monitor3Serial !== '-' && (
+                    <div className="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                      <span className="text-[11px] text-slate-500 font-medium block">Monitor Terciário (3)</span>
+                      <p className="font-semibold text-slate-800 text-xs mt-0.5">
+                        Marca: <span className="font-bold">{item.monitor3Marca || item.monitor2Marca || '-'}</span>
+                      </p>
+                      <div className="flex items-center justify-between mt-1">
+                        <span className="font-mono text-xs text-slate-700">
+                          Serial: {item.monitor3Serial}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => copyToClipboard(item.monitor3Serial!, 'm3-serial')}
+                          className="text-slate-400 hover:text-slate-700 p-0.5 rounded"
+                          title="Copiar serial"
+                        >
+                          {copiedField === 'm3-serial' ? (
+                            <Check className="w-3 h-3 text-emerald-600" />
+                          ) : (
+                            <Copy className="w-3 h-3" />
+                          )}
+                        </button>
+                      </div>
+                    </div>
+                  )}
 
                   <div className="bg-slate-50 rounded-xl p-3 border border-slate-100">
                     <span className="text-[11px] text-slate-500 font-medium block">Adaptador de Vídeo</span>

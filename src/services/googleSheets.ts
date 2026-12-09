@@ -363,8 +363,14 @@ export function parseXlsxBuffer(
         const nome = getVal('NOME', 'HOSTNAME', 'COMPUTADOR');
         const m1s = getVal('MONITOR 1 (SERIAL)', 'MONITOR 1', 'SERIAL MONITOR 1') || '-';
         const m1m = getVal('MARCA MONITOR 1', 'MARCA M1') || '-';
-        const m2s = getVal('MONITOR 2 (SERIAL)', 'MONITOR 2', 'SERIAL MONITOR 2') || '-';
+        const rawM2s = getVal('MONITOR 2 (SERIAL)', 'MONITOR 2', 'SERIAL MONITOR 2') || '-';
+        const m2Parts = rawM2s !== '-' && rawM2s.includes('/')
+          ? rawM2s.split('/').map((s) => s.trim()).filter(Boolean)
+          : [rawM2s];
+        const m2s = m2Parts[0] || '-';
         const m2m = getVal('MARCA MONITOR 2', 'MARCA M2') || '-';
+        const m3s = getVal('MONITOR 3 (SERIAL)', 'MONITOR 3', 'SERIAL MONITOR 3') || m2Parts[1] || '-';
+        const m3m = getVal('MARCA MONITOR 3', 'MARCA M3') || (m3s !== '-' ? m2m : '-');
         const adapt = getVal('ADAPTADOR', 'ADAPT.').toUpperCase().includes('SIM') ? 'SIM' : 'NÃO';
         const nbMod = getVal('NOBREAK_MODELO', 'NOBREAK/ MÓDULO', 'NOBREAK', 'MODULO') || '-';
         const nbSer = getVal('NOBREAK_SERIAL', 'SERIAL NOBREAK', 'SERIAL MÓDULO', 'SERIAL NOBREAK/MÓDULO') || '-';
@@ -401,6 +407,8 @@ export function parseXlsxBuffer(
           monitor1Marca: isRowPrinter ? '-' : m1m,
           monitor2Serial: isRowPrinter ? '-' : m2s,
           monitor2Marca: isRowPrinter ? '-' : m2m,
+          monitor3Serial: isRowPrinter ? '-' : m3s,
+          monitor3Marca: isRowPrinter ? '-' : m3m,
           adaptador: isRowPrinter ? 'NÃO' : adapt,
           nobreakModelo: isRowPrinter ? '-' : nbMod,
           nobreakSerial: isRowPrinter ? '-' : nbSer,

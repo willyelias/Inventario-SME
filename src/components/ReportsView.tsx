@@ -296,7 +296,8 @@ export const ReportsView: React.FC<ReportsViewProps> = ({
         if (isPrinter) return '-';
         const m1 = item.monitor1Serial && item.monitor1Serial !== '-' ? `M1: ${item.monitor1Serial}${item.monitor1Marca ? ` (${item.monitor1Marca})` : ''}` : '';
         const m2 = item.monitor2Serial && item.monitor2Serial !== '-' ? `M2: ${item.monitor2Serial}${item.monitor2Marca ? ` (${item.monitor2Marca})` : ''}` : '';
-        return [m1, m2].filter(Boolean).join(' | ') || 'Sem monitor';
+        const m3 = item.monitor3Serial && item.monitor3Serial !== '-' ? `M3: ${item.monitor3Serial}${item.monitor3Marca ? ` (${item.monitor3Marca})` : ''}` : '';
+        return [m1, m2, m3].filter(Boolean).join(' | ') || 'Sem monitor';
       case 'nobreak':
         if (!item.nobreakModelo || item.nobreakModelo === '-') return '-';
         return `${item.nobreakModelo}${item.nobreakSerial && item.nobreakSerial !== '-' ? ` (S/N: ${item.nobreakSerial})` : ''}`;

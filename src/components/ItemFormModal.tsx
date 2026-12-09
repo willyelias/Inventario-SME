@@ -51,6 +51,8 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
     monitor1Marca: 'POSITIVO',
     monitor2Serial: '',
     monitor2Marca: 'POSITIVO',
+    monitor3Serial: '',
+    monitor3Marca: 'POSITIVO',
     adaptador: 'NÃO',
     nobreakModelo: 'RAGTECH NEW 1200 STD TI',
     nobreakSerial: '',
@@ -63,6 +65,7 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
   });
 
   const [hasSecondMonitor, setHasSecondMonitor] = useState(false);
+  const [hasThirdMonitor, setHasThirdMonitor] = useState(false);
   const [hasNobreak, setHasNobreak] = useState(true);
 
   // Scanner modal state
@@ -77,6 +80,9 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
       setFormData(initialItem);
       setHasSecondMonitor(
         Boolean(initialItem.monitor2Serial && initialItem.monitor2Serial !== '-')
+      );
+      setHasThirdMonitor(
+        Boolean(initialItem.monitor3Serial && initialItem.monitor3Serial !== '-')
       );
       setHasNobreak(
         Boolean(initialItem.nobreakModelo && initialItem.nobreakModelo !== '-' && !initialItem.nobreakModelo.includes('NENHUM'))
@@ -94,6 +100,8 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
         monitor1Marca: 'POSITIVO',
         monitor2Serial: '-',
         monitor2Marca: '-',
+        monitor3Serial: '-',
+        monitor3Marca: '-',
         adaptador: 'NÃO',
         nobreakModelo: 'RAGTECH NEW 1200 STD TI',
         nobreakSerial: '',
@@ -105,6 +113,7 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
         signatureDataUrl: ''
       });
       setHasSecondMonitor(false);
+      setHasThirdMonitor(false);
       setHasNobreak(true);
     }
   }, [initialItem, totalItemsCount, isOpen]);
@@ -147,6 +156,8 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
       monitor1Marca: formData.monitor1Marca?.trim().toUpperCase() || '-',
       monitor2Serial: hasSecondMonitor ? (formData.monitor2Serial?.trim().toUpperCase() || '-') : '-',
       monitor2Marca: hasSecondMonitor ? (formData.monitor2Marca?.trim().toUpperCase() || '-') : '-',
+      monitor3Serial: hasThirdMonitor ? (formData.monitor3Serial?.trim().toUpperCase() || '-') : '-',
+      monitor3Marca: hasThirdMonitor ? (formData.monitor3Marca?.trim().toUpperCase() || '-') : '-',
       adaptador: formData.adaptador || 'NÃO',
       nobreakModelo: hasNobreak ? (formData.nobreakModelo?.trim().toUpperCase() || '-') : '-',
       nobreakSerial: hasNobreak ? (formData.nobreakSerial?.trim().toUpperCase() || '-') : '-',
@@ -393,15 +404,31 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
                 <Monitor className="w-4 h-4 text-emerald-600" />
                 <span>3. Monitores</span>
               </div>
-              <label className="flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
-                <input
-                  type="checkbox"
-                  checked={hasSecondMonitor}
-                  onChange={(e) => setHasSecondMonitor(e.target.checked)}
-                  className="rounded text-blue-600 focus:ring-blue-500 w-4 h-4"
-                />
-                Possui 2º Monitor
-              </label>
+              <div className="flex flex-wrap items-center gap-4">
+                <label className="flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={hasSecondMonitor}
+                    onChange={(e) => {
+                      setHasSecondMonitor(e.target.checked);
+                      if (!e.target.checked) setHasThirdMonitor(false);
+                    }}
+                    className="rounded text-blue-600 focus:ring-blue-500 w-4 h-4"
+                  />
+                  Possui 2º Monitor
+                </label>
+                {hasSecondMonitor && (
+                  <label className="flex items-center gap-2 text-xs font-medium text-indigo-700 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={hasThirdMonitor}
+                      onChange={(e) => setHasThirdMonitor(e.target.checked)}
+                      className="rounded text-indigo-600 focus:ring-indigo-500 w-4 h-4"
+                    />
+                    Possui 3º Monitor
+                  </label>
+                )}
+              </div>
             </div>
 
             {/* Monitor 1 */}
@@ -501,6 +528,51 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
                 </div>
               </div>
             )}
+
+            {/* Monitor 3 */}
+            {hasSecondMonitor && hasThirdMonitor && (
+              <div className="bg-white p-3 rounded-lg border border-indigo-200 mt-3 transition-all">
+                <div className="text-xs font-bold text-indigo-700 mb-2">Monitor 3 (Terciário)</div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-[11px] font-medium text-slate-600 mb-1">
+                      Serial Monitor 3
+                    </label>
+                    <div className="flex gap-1.5">
+                      <input
+                        type="text"
+                        value={formData.monitor3Serial === '-' ? '' : (formData.monitor3Serial || '')}
+                        onChange={(e) => handleChange('monitor3Serial', e.target.value)}
+                        placeholder="Ex: 207AZFM78299"
+                        className="flex-1 px-3 py-1.5 bg-slate-50 border border-slate-300 rounded-lg text-xs font-mono text-slate-800 focus:ring-2 focus:ring-blue-500 uppercase"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => openScanner('monitor3Serial')}
+                        className="p-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg transition-colors"
+                        title="Escanear Serial Monitor 3"
+                      >
+                        <Camera className="w-4 h-4" />
+                      </button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-[11px] font-medium text-slate-600 mb-1">
+                      Marca Monitor 3
+                    </label>
+                    <input
+                      list="marcas-monitor"
+                      type="text"
+                      value={formData.monitor3Marca === '-' ? '' : (formData.monitor3Marca || '')}
+                      onChange={(e) => handleChange('monitor3Marca', e.target.value)}
+                      placeholder="Ex: POSITIVO, AOC, HP"
+                      className="w-full px-3 py-1.5 bg-slate-50 border border-slate-300 rounded-lg text-xs text-slate-800 uppercase"
+                    />
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Section 4: Elétrica, Nobreak e Adaptador */}
@@ -593,6 +665,51 @@ export const ItemFormModal: React.FC<ItemFormModalProps> = ({
                     >
                       <Camera className="w-4 h-4" />
                     </button>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* Monitor 3 */}
+            {hasSecondMonitor && hasThirdMonitor && (
+              <div className="bg-white p-3 rounded-lg border border-indigo-200 mt-3 transition-all">
+                <div className="text-xs font-bold text-indigo-700 mb-2">Monitor 3 (Terciário)</div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-[11px] font-medium text-slate-600 mb-1">
+                      Serial Monitor 3
+                    </label>
+                    <div className="flex gap-1.5">
+                      <input
+                        type="text"
+                        value={formData.monitor3Serial === '-' ? '' : (formData.monitor3Serial || '')}
+                        onChange={(e) => handleChange('monitor3Serial', e.target.value)}
+                        placeholder="Ex: 207AZFM78299"
+                        className="flex-1 px-3 py-1.5 bg-slate-50 border border-slate-300 rounded-lg text-xs font-mono text-slate-800 focus:ring-2 focus:ring-blue-500 uppercase"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => openScanner('monitor3Serial')}
+                        className="p-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg transition-colors"
+                        title="Escanear Serial Monitor 3"
+                      >
+                        <Camera className="w-4 h-4" />
+                      </button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-[11px] font-medium text-slate-600 mb-1">
+                      Marca Monitor 3
+                    </label>
+                    <input
+                      list="marcas-monitor"
+                      type="text"
+                      value={formData.monitor3Marca === '-' ? '' : (formData.monitor3Marca || '')}
+                      onChange={(e) => handleChange('monitor3Marca', e.target.value)}
+                      placeholder="Ex: POSITIVO, AOC, HP"
+                      className="w-full px-3 py-1.5 bg-slate-50 border border-slate-300 rounded-lg text-xs text-slate-800 uppercase"
+                    />
                   </div>
                 </div>
               </div>
