@@ -51,8 +51,8 @@ import {
   isPrinterItem
 } from './utils/inventoryValidation';
 
-const CURRENT_DATA_VERSION = 'v5_2026_11_30';
-const STORAGE_KEY_ITEMS = 'inventario_ti_items_v5';
+const CURRENT_DATA_VERSION = 'v6_2026_12_09';
+const STORAGE_KEY_ITEMS = 'inventario_ti_items_v6';
 const STORAGE_KEY_DATA_VERSION = 'inventario_ti_data_version';
 const STORAGE_KEY_CONFIG = 'inventario_ti_sheets_config_v1';
 
@@ -134,8 +134,19 @@ export default function App() {
   const [isAdminLoggedIn, setIsAdminLoggedIn] = useState<boolean>(() => isAdminAuthenticated());
 
   useEffect(() => {
-    const unsubscribeAuth = onAuthStateChanged(auth, (user) => {
+    const unsubscribeAuth = onAuthStateChanged(auth, async (user) => {
       setIsAdminLoggedIn(Boolean(user));
+      if (user) {
+        try {
+          const cloudVersion = await getDatasetVersionFirestore();
+          if (cloudVersion !== CURRENT_DATA_VERSION) {
+            await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
+            await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
+          }
+        } catch (e) {
+          console.warn('Aviso ao sincronizar nova versão com o Firestore:', e);
+        }
+      }
     });
     return () => unsubscribeAuth();
   }, []);
@@ -197,10 +208,10 @@ export default function App() {
     let isInitialLoad = true;
 
     async function checkAndSyncCloud() {
+      if (!auth.currentUser) return;
       try {
         const cloudVersion = await getDatasetVersionFirestore();
         if (cloudVersion !== CURRENT_DATA_VERSION) {
-          console.log('Sincronizando nova versão do dataset com o Firestore...');
           await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
           await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
         }
