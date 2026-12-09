@@ -7479,6 +7479,106 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
   {
     "id": "inv-300",
     "itemNumber": 300,
+    "setor": "DEFIN",
+    "sala": "221",
+    "marca": "POSITIVO",
+    "modelo": "C6300 MINIPRO",
+    "nome": "SME-322-11",
+    "serial": "5A334JH2M",
+    "monitor1Serial": "707F01718",
+    "monitor1Marca": "POSITIVO",
+    "monitor2Serial": "GGY3CIA00A175",
+    "monitor2Marca": "AOC",
+    "adaptador": "SIM",
+    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
+    "nobreakSerial": "4137223194080",
+    "responsavel": "LÍDIA MARA DINIZ CAVALCANTE",
+    "matriculaCpf": "06941715499",
+    "funcao": "TECNICO ADMINISTRATIVO",
+    "termoAssinado": "SIM",
+    "observacoes": "",
+    "syncedToGoogleSheet": false,
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "updatedAt": "09/12/2026 12:35"
+  },
+  {
+    "id": "inv-301",
+    "itemNumber": 301,
+    "setor": "DEFIN",
+    "sala": "221",
+    "marca": "POSITIVO",
+    "modelo": "C6300 MINIPRO",
+    "nome": "SME-322-09",
+    "serial": "5A334JP00",
+    "monitor1Serial": "207AZNK7W447",
+    "monitor1Marca": "POSITIVO",
+    "monitor2Serial": "GGY3BIA001678",
+    "monitor2Marca": "AOC",
+    "adaptador": "SIM",
+    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
+    "nobreakSerial": "4137223194400",
+    "responsavel": "FERNANDO ANTONIO BEZERRA NETO",
+    "matriculaCpf": "11182999492",
+    "funcao": "ASSISTENTE DE SECRETARIADO",
+    "termoAssinado": "SIM",
+    "observacoes": "",
+    "syncedToGoogleSheet": false,
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "updatedAt": "09/12/2026 12:35"
+  },
+  {
+    "id": "inv-302",
+    "itemNumber": 302,
+    "setor": "DEFIN",
+    "sala": "221",
+    "marca": "POSITIVO",
+    "modelo": "C6300 MINIPRO",
+    "nome": "SME-322-02",
+    "serial": "5A334JJ57",
+    "monitor1Serial": "207AZNK0S527",
+    "monitor1Marca": "POSITIVO",
+    "monitor2Serial": "VA290253",
+    "monitor2Marca": "LENOVO",
+    "adaptador": "SIM",
+    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
+    "nobreakSerial": "4137224118280",
+    "responsavel": "CARLOS EDUARDO DE A GOMES",
+    "matriculaCpf": "464503",
+    "funcao": "ASSISTENTE ADMINISTRATIVO",
+    "termoAssinado": "SIM",
+    "observacoes": "",
+    "syncedToGoogleSheet": false,
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "updatedAt": "09/12/2026 12:35"
+  },
+  {
+    "id": "inv-303",
+    "itemNumber": 303,
+    "setor": "DEFIN",
+    "sala": "221",
+    "marca": "POSITIVO",
+    "modelo": "C6300 MINIPRO",
+    "nome": "SME-321-02",
+    "serial": "5A334J845",
+    "monitor1Serial": "207AZER7X388",
+    "monitor1Marca": "POSITIVO",
+    "monitor2Serial": "203AZYE85306/207AZFM78299",
+    "monitor2Marca": "POSITIVO",
+    "adaptador": "SIM",
+    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
+    "nobreakSerial": "4137224121720",
+    "responsavel": "ÁLVARO ANDRÉ DOS SANTOS OLIVEIRA",
+    "matriculaCpf": "73.322-5",
+    "funcao": "CHEFE DE SETOR",
+    "termoAssinado": "SIM",
+    "observacoes": "",
+    "syncedToGoogleSheet": false,
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "updatedAt": "09/12/2026 12:35"
+  },
+  {
+    "id": "inv-304",
+    "itemNumber": 304,
     "setor": "APA",
     "sala": "233",
     "marca": "CANON",
@@ -7502,8 +7602,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-301",
-    "itemNumber": 301,
+    "id": "inv-305",
+    "itemNumber": 305,
     "setor": "APOIO GABINETE",
     "sala": "231",
     "marca": "HP",
@@ -7527,8 +7627,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-302",
-    "itemNumber": 302,
+    "id": "inv-306",
+    "itemNumber": 306,
     "setor": "ASCOM",
     "sala": "227",
     "marca": "CANON",
@@ -7552,8 +7652,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-303",
-    "itemNumber": 303,
+    "id": "inv-307",
+    "itemNumber": 307,
     "setor": "CENSO",
     "sala": "134",
     "marca": "CANON",
@@ -7577,8 +7677,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-304",
-    "itemNumber": 304,
+    "id": "inv-308",
+    "itemNumber": 308,
     "setor": "COAPC",
     "sala": "109",
     "marca": "CANON",
@@ -7602,8 +7702,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-305",
-    "itemNumber": 305,
+    "id": "inv-309",
+    "itemNumber": 309,
     "setor": "COAPC",
     "sala": "109",
     "marca": "CANON",
@@ -7627,8 +7727,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-306",
-    "itemNumber": 306,
+    "id": "inv-310",
+    "itemNumber": 310,
     "setor": "COAPC",
     "sala": "109",
     "marca": "HP",
@@ -7652,8 +7752,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-307",
-    "itemNumber": 307,
+    "id": "inv-311",
+    "itemNumber": 311,
     "setor": "COPHEP",
     "sala": "125",
     "marca": "HP",
@@ -7677,8 +7777,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-308",
-    "itemNumber": 308,
+    "id": "inv-312",
+    "itemNumber": 312,
     "setor": "DAE",
     "sala": "205",
     "marca": "CANON",
@@ -7702,8 +7802,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-309",
-    "itemNumber": 309,
+    "id": "inv-313",
+    "itemNumber": 313,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -7727,8 +7827,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-310",
-    "itemNumber": 310,
+    "id": "inv-314",
+    "itemNumber": 314,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -7752,8 +7852,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-311",
-    "itemNumber": 311,
+    "id": "inv-315",
+    "itemNumber": 315,
     "setor": "DAE/PJE",
     "sala": "101",
     "marca": "HP",
@@ -7777,8 +7877,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-312",
-    "itemNumber": 312,
+    "id": "inv-316",
+    "itemNumber": 316,
     "setor": "DAE/PJE",
     "sala": "101",
     "marca": "HP",
@@ -7802,8 +7902,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-313",
-    "itemNumber": 313,
+    "id": "inv-317",
+    "itemNumber": 317,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -7827,8 +7927,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-314",
-    "itemNumber": 314,
+    "id": "inv-318",
+    "itemNumber": 318,
     "setor": "DAG",
     "sala": "220",
     "marca": "CANON",
@@ -7852,8 +7952,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-315",
-    "itemNumber": 315,
+    "id": "inv-319",
+    "itemNumber": 319,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -7877,8 +7977,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-316",
-    "itemNumber": 316,
+    "id": "inv-320",
+    "itemNumber": 320,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -7902,8 +8002,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-317",
-    "itemNumber": 317,
+    "id": "inv-321",
+    "itemNumber": 321,
     "setor": "DEI",
     "sala": "213",
     "marca": "CANON",
@@ -7927,8 +8027,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-318",
-    "itemNumber": 318,
+    "id": "inv-322",
+    "itemNumber": 322,
     "setor": "DGE",
     "sala": "106",
     "marca": "HP",
@@ -7952,8 +8052,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-319",
-    "itemNumber": 319,
+    "id": "inv-323",
+    "itemNumber": 323,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "HP",
@@ -7977,8 +8077,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-320",
-    "itemNumber": 320,
+    "id": "inv-324",
+    "itemNumber": 324,
     "setor": "DRH-ARQUIVO",
     "sala": "124",
     "marca": "CANON",
@@ -8002,8 +8102,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-321",
-    "itemNumber": 321,
+    "id": "inv-325",
+    "itemNumber": 325,
     "setor": "DRH-CH",
     "sala": "126/127",
     "marca": "CANON",
@@ -8027,8 +8127,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-322",
-    "itemNumber": 322,
+    "id": "inv-326",
+    "itemNumber": 326,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "CANON",
@@ -8052,8 +8152,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-323",
-    "itemNumber": 323,
+    "id": "inv-327",
+    "itemNumber": 327,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "CANON",
@@ -8077,8 +8177,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-324",
-    "itemNumber": 324,
+    "id": "inv-328",
+    "itemNumber": 328,
     "setor": "DRH-REDACAO",
     "sala": "118",
     "marca": "CANON",
@@ -8102,8 +8202,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-325",
-    "itemNumber": 325,
+    "id": "inv-329",
+    "itemNumber": 329,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "CANON",
@@ -8127,8 +8227,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-326",
-    "itemNumber": 326,
+    "id": "inv-330",
+    "itemNumber": 330,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "CANON",
@@ -8152,8 +8252,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-327",
-    "itemNumber": 327,
+    "id": "inv-331",
+    "itemNumber": 331,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "CANON",
@@ -8177,8 +8277,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-328",
-    "itemNumber": 328,
+    "id": "inv-332",
+    "itemNumber": 332,
     "setor": "OUVIDORIA",
     "sala": "116",
     "marca": "HP",
@@ -8202,8 +8302,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-329",
-    "itemNumber": 329,
+    "id": "inv-333",
+    "itemNumber": 333,
     "setor": "PAT",
     "sala": "130",
     "marca": "HP",
@@ -8227,8 +8327,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-330",
-    "itemNumber": 330,
+    "id": "inv-334",
+    "itemNumber": 334,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "HP",
@@ -8252,8 +8352,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-331",
-    "itemNumber": 331,
+    "id": "inv-335",
+    "itemNumber": 335,
     "setor": "SAAG",
     "sala": "301",
     "marca": "CANON",
@@ -8277,8 +8377,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-332",
-    "itemNumber": 332,
+    "id": "inv-336",
+    "itemNumber": 336,
     "setor": "SAGE",
     "sala": "303",
     "marca": "HP",
@@ -8302,8 +8402,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-333",
-    "itemNumber": 333,
+    "id": "inv-337",
+    "itemNumber": 337,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "CANON",
@@ -8327,8 +8427,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-334",
-    "itemNumber": 334,
+    "id": "inv-338",
+    "itemNumber": 338,
     "setor": "UGCST",
     "sala": "129",
     "marca": "HP",
@@ -8352,8 +8452,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-335",
-    "itemNumber": 335,
+    "id": "inv-339",
+    "itemNumber": 339,
     "setor": "UTCI",
     "sala": "132",
     "marca": "HP",
@@ -8377,8 +8477,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-336",
-    "itemNumber": 336,
+    "id": "inv-340",
+    "itemNumber": 340,
     "setor": "-",
     "sala": "226",
     "marca": "CANON",
@@ -8402,8 +8502,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-337",
-    "itemNumber": 337,
+    "id": "inv-341",
+    "itemNumber": 341,
     "setor": "-",
     "sala": "114",
     "marca": "HP",
@@ -8427,8 +8527,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-338",
-    "itemNumber": 338,
+    "id": "inv-342",
+    "itemNumber": 342,
     "setor": "-",
     "sala": "226",
     "marca": "HP",
@@ -8452,8 +8552,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-339",
-    "itemNumber": 339,
+    "id": "inv-343",
+    "itemNumber": 343,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "HP",
@@ -8477,8 +8577,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-340",
-    "itemNumber": 340,
+    "id": "inv-344",
+    "itemNumber": 344,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "HP",
