@@ -220,60 +220,6 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
   {
     "id": "inv-9",
     "itemNumber": 9,
-    "setor": "DEFIN",
-    "sala": "224",
-    "marca": "POSITIVO",
-    "modelo": "C6300 MINIPRO",
-    "nome": "-",
-    "serial": "5A334JJ57",
-    "monitor1Serial": "VA290253",
-    "monitor1Marca": "POSITIVO",
-    "monitor2Serial": "207AZNK05527",
-    "monitor2Marca": "POSITIVO",
-    "monitor3Serial": "-",
-    "monitor3Marca": "-",
-    "adaptador": "NÃO",
-    "nobreakModelo": "-",
-    "nobreakSerial": "-",
-    "responsavel": "",
-    "matriculaCpf": "",
-    "funcao": "",
-    "termoAssinado": "NÃO",
-    "observacoes": "",
-    "syncedToGoogleSheet": false,
-    "createdAt": "2026-10-08T12:00:00.000Z",
-    "updatedAt": "09/12/2026 12:35"
-  },
-  {
-    "id": "inv-10",
-    "itemNumber": 10,
-    "setor": "DEFIN-PRESTAÇÃO",
-    "sala": "222",
-    "marca": "-",
-    "modelo": "-",
-    "nome": "-",
-    "serial": "-",
-    "monitor1Serial": "20AZPU7X088",
-    "monitor1Marca": "POSITIVO",
-    "monitor2Serial": "207AZHY7W625",
-    "monitor2Marca": "POSITIVO",
-    "monitor3Serial": "-",
-    "monitor3Marca": "-",
-    "adaptador": "NÃO",
-    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
-    "nobreakSerial": "4137224118510",
-    "responsavel": "LEONARDO",
-    "matriculaCpf": "",
-    "funcao": "",
-    "termoAssinado": "NÃO",
-    "observacoes": "Apenas o monitor (computador desaparecido)",
-    "syncedToGoogleSheet": false,
-    "createdAt": "2026-10-08T12:00:00.000Z",
-    "updatedAt": "09/12/2026 12:35"
-  },
-  {
-    "id": "inv-11",
-    "itemNumber": 11,
     "setor": "SAGP",
     "sala": "205",
     "marca": "POSITIVO",
@@ -299,8 +245,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-12",
-    "itemNumber": 12,
+    "id": "inv-10",
+    "itemNumber": 10,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -326,8 +272,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-13",
-    "itemNumber": 13,
+    "id": "inv-11",
+    "itemNumber": 11,
     "setor": "APA",
     "sala": "233",
     "marca": "SONY VAIO",
@@ -353,8 +299,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-14",
-    "itemNumber": 14,
+    "id": "inv-12",
+    "itemNumber": 12,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -380,8 +326,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-15",
-    "itemNumber": 15,
+    "id": "inv-13",
+    "itemNumber": 13,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -407,8 +353,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-16",
-    "itemNumber": 16,
+    "id": "inv-14",
+    "itemNumber": 14,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -434,8 +380,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-17",
-    "itemNumber": 17,
+    "id": "inv-15",
+    "itemNumber": 15,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -461,8 +407,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-18",
-    "itemNumber": 18,
+    "id": "inv-16",
+    "itemNumber": 16,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -488,8 +434,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-19",
-    "itemNumber": 19,
+    "id": "inv-17",
+    "itemNumber": 17,
     "setor": "APA",
     "sala": "233",
     "marca": "POSITIVO",
@@ -515,8 +461,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-20",
-    "itemNumber": 20,
+    "id": "inv-18",
+    "itemNumber": 18,
     "setor": "APOIO GABINETE",
     "sala": "231",
     "marca": "POSITIVO",
@@ -542,8 +488,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-21",
-    "itemNumber": 21,
+    "id": "inv-19",
+    "itemNumber": 19,
     "setor": "APOIO GABINETE",
     "sala": "231",
     "marca": "POSITIVO",
@@ -569,8 +515,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-22",
-    "itemNumber": 22,
+    "id": "inv-20",
+    "itemNumber": 20,
     "setor": "ASCOM",
     "sala": "227",
     "marca": "POSITIVO",
@@ -596,8 +542,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-23",
-    "itemNumber": 23,
+    "id": "inv-21",
+    "itemNumber": 21,
     "setor": "ASCOM",
     "sala": "227",
     "marca": "POSITIVO",
@@ -623,8 +569,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-24",
-    "itemNumber": 24,
+    "id": "inv-22",
+    "itemNumber": 22,
     "setor": "ASCOM",
     "sala": "227",
     "marca": "SONY VAIO",
@@ -650,8 +596,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-25",
-    "itemNumber": 25,
+    "id": "inv-23",
+    "itemNumber": 23,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -677,8 +623,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-26",
-    "itemNumber": 26,
+    "id": "inv-24",
+    "itemNumber": 24,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -704,8 +650,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-27",
-    "itemNumber": 27,
+    "id": "inv-25",
+    "itemNumber": 25,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -731,8 +677,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-28",
-    "itemNumber": 28,
+    "id": "inv-26",
+    "itemNumber": 26,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -758,8 +704,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-29",
-    "itemNumber": 29,
+    "id": "inv-27",
+    "itemNumber": 27,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -785,8 +731,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-30",
-    "itemNumber": 30,
+    "id": "inv-28",
+    "itemNumber": 28,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -812,8 +758,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-31",
-    "itemNumber": 31,
+    "id": "inv-29",
+    "itemNumber": 29,
     "setor": "ASSEJUR",
     "sala": "226",
     "marca": "POSITIVO",
@@ -839,8 +785,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-32",
-    "itemNumber": 32,
+    "id": "inv-30",
+    "itemNumber": 30,
     "setor": "ASSESSORIA JURIDICA",
     "sala": "226",
     "marca": "POSITIVO",
@@ -866,8 +812,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-33",
-    "itemNumber": 33,
+    "id": "inv-31",
+    "itemNumber": 31,
     "setor": "ASSESSORIA JURIDICA",
     "sala": "226",
     "marca": "POSITIVO",
@@ -893,8 +839,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-34",
-    "itemNumber": 34,
+    "id": "inv-32",
+    "itemNumber": 32,
     "setor": "ASSESSORIA JURIDICA",
     "sala": "226",
     "marca": "POSITIVO",
@@ -920,8 +866,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-35",
-    "itemNumber": 35,
+    "id": "inv-33",
+    "itemNumber": 33,
     "setor": "ASSESSORIA JURIDICA",
     "sala": "226",
     "marca": "SONY VAIO",
@@ -947,8 +893,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-36",
-    "itemNumber": 36,
+    "id": "inv-34",
+    "itemNumber": 34,
     "setor": "ASTEC",
     "sala": "230",
     "marca": "POSITIVO",
@@ -974,8 +920,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-37",
-    "itemNumber": 37,
+    "id": "inv-35",
+    "itemNumber": 35,
     "setor": "ASTEC",
     "sala": "230",
     "marca": "POSITIVO",
@@ -1001,8 +947,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-38",
-    "itemNumber": 38,
+    "id": "inv-36",
+    "itemNumber": 36,
     "setor": "CENSO",
     "sala": "134",
     "marca": "POSITIVO",
@@ -1028,8 +974,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-39",
-    "itemNumber": 39,
+    "id": "inv-37",
+    "itemNumber": 37,
     "setor": "CENSO",
     "sala": "134",
     "marca": "POSITIVO",
@@ -1055,8 +1001,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-40",
-    "itemNumber": 40,
+    "id": "inv-38",
+    "itemNumber": 38,
     "setor": "CENSO",
     "sala": "134",
     "marca": "POSITIVO",
@@ -1082,8 +1028,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-41",
-    "itemNumber": 41,
+    "id": "inv-39",
+    "itemNumber": 39,
     "setor": "CENSO",
     "sala": "134",
     "marca": "POSITIVO",
@@ -1109,8 +1055,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-42",
-    "itemNumber": 42,
+    "id": "inv-40",
+    "itemNumber": 40,
     "setor": "CENSO",
     "sala": "134",
     "marca": "POSITIVO",
@@ -1136,8 +1082,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-43",
-    "itemNumber": 43,
+    "id": "inv-41",
+    "itemNumber": 41,
     "setor": "CHEFIA DE GABINETE",
     "sala": "229",
     "marca": "POSITIVO",
@@ -1163,8 +1109,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-44",
-    "itemNumber": 44,
+    "id": "inv-42",
+    "itemNumber": 42,
     "setor": "CME",
     "sala": "108",
     "marca": "HP",
@@ -1190,8 +1136,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-45",
-    "itemNumber": 45,
+    "id": "inv-43",
+    "itemNumber": 43,
     "setor": "COAPC",
     "sala": "109",
     "marca": "POSITIVO",
@@ -1217,8 +1163,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-46",
-    "itemNumber": 46,
+    "id": "inv-44",
+    "itemNumber": 44,
     "setor": "COAPC",
     "sala": "109",
     "marca": "POSITIVO",
@@ -1244,8 +1190,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-47",
-    "itemNumber": 47,
+    "id": "inv-45",
+    "itemNumber": 45,
     "setor": "COAPC",
     "sala": "109",
     "marca": "POSITIVO",
@@ -1271,8 +1217,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-48",
-    "itemNumber": 48,
+    "id": "inv-46",
+    "itemNumber": 46,
     "setor": "COAPC",
     "sala": "109",
     "marca": "POSITIVO",
@@ -1298,8 +1244,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-49",
-    "itemNumber": 49,
+    "id": "inv-47",
+    "itemNumber": 47,
     "setor": "COAPC",
     "sala": "109",
     "marca": "POSITIVO",
@@ -1325,8 +1271,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-50",
-    "itemNumber": 50,
+    "id": "inv-48",
+    "itemNumber": 48,
     "setor": "COMPEC",
     "sala": "107",
     "marca": "POSITIVO",
@@ -1352,8 +1298,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-51",
-    "itemNumber": 51,
+    "id": "inv-49",
+    "itemNumber": 49,
     "setor": "COMPEC",
     "sala": "107",
     "marca": "POSITIVO",
@@ -1379,8 +1325,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-52",
-    "itemNumber": 52,
+    "id": "inv-50",
+    "itemNumber": 50,
     "setor": "COPHEP",
     "sala": "125",
     "marca": "SONY VAIO",
@@ -1406,8 +1352,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-53",
-    "itemNumber": 53,
+    "id": "inv-51",
+    "itemNumber": 51,
     "setor": "COPHEP",
     "sala": "125",
     "marca": "POSITIVO",
@@ -1433,8 +1379,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-54",
-    "itemNumber": 54,
+    "id": "inv-52",
+    "itemNumber": 52,
     "setor": "COPHEP",
     "sala": "125",
     "marca": "POSITIVO",
@@ -1460,8 +1406,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-55",
-    "itemNumber": 55,
+    "id": "inv-53",
+    "itemNumber": 53,
     "setor": "COPHEP",
     "sala": "125",
     "marca": "POSITIVO",
@@ -1487,62 +1433,62 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
+    "id": "inv-54",
+    "itemNumber": 54,
+    "setor": "CPGPC",
+    "sala": "226",
+    "marca": "POSITIVO",
+    "modelo": "C6300 MINIPRO",
+    "nome": "SME-508-01",
+    "serial": "5A334JN5J",
+    "monitor1Serial": "207AZBZ7W381",
+    "monitor1Marca": "POSITIVO",
+    "monitor2Serial": "-",
+    "monitor2Marca": "-",
+    "monitor3Serial": "-",
+    "monitor3Marca": "-",
+    "adaptador": "NÃO",
+    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
+    "nobreakSerial": "4137224122680",
+    "responsavel": "CRISTIANE RODRIGUES DE MELO MOREIRA",
+    "matriculaCpf": "454478",
+    "funcao": "SECRETARIA",
+    "termoAssinado": "SIM",
+    "observacoes": "",
+    "syncedToGoogleSheet": false,
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "updatedAt": "09/12/2026 12:35"
+  },
+  {
+    "id": "inv-55",
+    "itemNumber": 55,
+    "setor": "CPGPC",
+    "sala": "226",
+    "marca": "POSITIVO",
+    "modelo": "C6300 MINIPRO",
+    "nome": "SME-508-01",
+    "serial": "5A334JN5J",
+    "monitor1Serial": "207AZBZ7W381",
+    "monitor1Marca": "POSITIVO",
+    "monitor2Serial": "-",
+    "monitor2Marca": "-",
+    "monitor3Serial": "-",
+    "monitor3Marca": "-",
+    "adaptador": "NÃO",
+    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
+    "nobreakSerial": "4137224122680",
+    "responsavel": "CRISTIANE RODRIGUES DE MELO MOREIRA",
+    "matriculaCpf": "454478",
+    "funcao": "SECRETARIA",
+    "termoAssinado": "SIM",
+    "observacoes": "",
+    "syncedToGoogleSheet": false,
+    "createdAt": "2026-10-08T12:00:00.000Z",
+    "updatedAt": "09/12/2026 12:35"
+  },
+  {
     "id": "inv-56",
     "itemNumber": 56,
-    "setor": "CPGPC",
-    "sala": "226",
-    "marca": "POSITIVO",
-    "modelo": "C6300 MINIPRO",
-    "nome": "SME-508-01",
-    "serial": "5A334JN5J",
-    "monitor1Serial": "207AZBZ7W381",
-    "monitor1Marca": "POSITIVO",
-    "monitor2Serial": "-",
-    "monitor2Marca": "-",
-    "monitor3Serial": "-",
-    "monitor3Marca": "-",
-    "adaptador": "NÃO",
-    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
-    "nobreakSerial": "4137224122680",
-    "responsavel": "CRISTIANE RODRIGUES DE MELO MOREIRA",
-    "matriculaCpf": "454478",
-    "funcao": "SECRETARIA",
-    "termoAssinado": "SIM",
-    "observacoes": "",
-    "syncedToGoogleSheet": false,
-    "createdAt": "2026-10-08T12:00:00.000Z",
-    "updatedAt": "09/12/2026 12:35"
-  },
-  {
-    "id": "inv-57",
-    "itemNumber": 57,
-    "setor": "CPGPC",
-    "sala": "226",
-    "marca": "POSITIVO",
-    "modelo": "C6300 MINIPRO",
-    "nome": "SME-508-01",
-    "serial": "5A334JN5J",
-    "monitor1Serial": "207AZBZ7W381",
-    "monitor1Marca": "POSITIVO",
-    "monitor2Serial": "-",
-    "monitor2Marca": "-",
-    "monitor3Serial": "-",
-    "monitor3Marca": "-",
-    "adaptador": "NÃO",
-    "nobreakModelo": "RAGTECH NEW 1200 STD TI",
-    "nobreakSerial": "4137224122680",
-    "responsavel": "CRISTIANE RODRIGUES DE MELO MOREIRA",
-    "matriculaCpf": "454478",
-    "funcao": "SECRETARIA",
-    "termoAssinado": "SIM",
-    "observacoes": "",
-    "syncedToGoogleSheet": false,
-    "createdAt": "2026-10-08T12:00:00.000Z",
-    "updatedAt": "09/12/2026 12:35"
-  },
-  {
-    "id": "inv-58",
-    "itemNumber": 58,
     "setor": "DAE",
     "sala": "215",
     "marca": "HP",
@@ -1568,8 +1514,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-59",
-    "itemNumber": 59,
+    "id": "inv-57",
+    "itemNumber": 57,
     "setor": "DAE",
     "sala": "215",
     "marca": "HP",
@@ -1595,8 +1541,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-60",
-    "itemNumber": 60,
+    "id": "inv-58",
+    "itemNumber": 58,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -1622,8 +1568,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-61",
-    "itemNumber": 61,
+    "id": "inv-59",
+    "itemNumber": 59,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -1649,8 +1595,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-62",
-    "itemNumber": 62,
+    "id": "inv-60",
+    "itemNumber": 60,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -1676,8 +1622,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-63",
-    "itemNumber": 63,
+    "id": "inv-61",
+    "itemNumber": 61,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -1703,8 +1649,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-64",
-    "itemNumber": 64,
+    "id": "inv-62",
+    "itemNumber": 62,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -1730,8 +1676,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-65",
-    "itemNumber": 65,
+    "id": "inv-63",
+    "itemNumber": 63,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1757,8 +1703,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-66",
-    "itemNumber": 66,
+    "id": "inv-64",
+    "itemNumber": 64,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1784,8 +1730,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-67",
-    "itemNumber": 67,
+    "id": "inv-65",
+    "itemNumber": 65,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1811,8 +1757,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-68",
-    "itemNumber": 68,
+    "id": "inv-66",
+    "itemNumber": 66,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "-",
@@ -1838,8 +1784,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-69",
-    "itemNumber": 69,
+    "id": "inv-67",
+    "itemNumber": 67,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1865,8 +1811,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-70",
-    "itemNumber": 70,
+    "id": "inv-68",
+    "itemNumber": 68,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1892,8 +1838,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-71",
-    "itemNumber": 71,
+    "id": "inv-69",
+    "itemNumber": 69,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1919,8 +1865,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-72",
-    "itemNumber": 72,
+    "id": "inv-70",
+    "itemNumber": 70,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1946,8 +1892,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-73",
-    "itemNumber": 73,
+    "id": "inv-71",
+    "itemNumber": 71,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -1973,8 +1919,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-74",
-    "itemNumber": 74,
+    "id": "inv-72",
+    "itemNumber": 72,
     "setor": "DAG",
     "sala": "220",
     "marca": "-",
@@ -2000,8 +1946,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-75",
-    "itemNumber": 75,
+    "id": "inv-73",
+    "itemNumber": 73,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2027,8 +1973,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-76",
-    "itemNumber": 76,
+    "id": "inv-74",
+    "itemNumber": 74,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2054,8 +2000,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-77",
-    "itemNumber": 77,
+    "id": "inv-75",
+    "itemNumber": 75,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2081,8 +2027,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-78",
-    "itemNumber": 78,
+    "id": "inv-76",
+    "itemNumber": 76,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2108,8 +2054,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-79",
-    "itemNumber": 79,
+    "id": "inv-77",
+    "itemNumber": 77,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2135,8 +2081,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-80",
-    "itemNumber": 80,
+    "id": "inv-78",
+    "itemNumber": 78,
     "setor": "DAG",
     "sala": "220",
     "marca": "SONY VAIO",
@@ -2162,8 +2108,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-81",
-    "itemNumber": 81,
+    "id": "inv-79",
+    "itemNumber": 79,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2189,8 +2135,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-82",
-    "itemNumber": 82,
+    "id": "inv-80",
+    "itemNumber": 80,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2216,8 +2162,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-83",
-    "itemNumber": 83,
+    "id": "inv-81",
+    "itemNumber": 81,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2243,8 +2189,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-84",
-    "itemNumber": 84,
+    "id": "inv-82",
+    "itemNumber": 82,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2270,8 +2216,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-85",
-    "itemNumber": 85,
+    "id": "inv-83",
+    "itemNumber": 83,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2297,8 +2243,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-86",
-    "itemNumber": 86,
+    "id": "inv-84",
+    "itemNumber": 84,
     "setor": "DAG",
     "sala": "220",
     "marca": "POSITIVO",
@@ -2324,8 +2270,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-87",
-    "itemNumber": 87,
+    "id": "inv-85",
+    "itemNumber": 85,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2351,8 +2297,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-88",
-    "itemNumber": 88,
+    "id": "inv-86",
+    "itemNumber": 86,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2378,8 +2324,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-89",
-    "itemNumber": 89,
+    "id": "inv-87",
+    "itemNumber": 87,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2405,8 +2351,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-90",
-    "itemNumber": 90,
+    "id": "inv-88",
+    "itemNumber": 88,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2432,8 +2378,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-91",
-    "itemNumber": 91,
+    "id": "inv-89",
+    "itemNumber": 89,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2459,8 +2405,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-92",
-    "itemNumber": 92,
+    "id": "inv-90",
+    "itemNumber": 90,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -2486,8 +2432,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-93",
-    "itemNumber": 93,
+    "id": "inv-91",
+    "itemNumber": 91,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2513,8 +2459,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-94",
-    "itemNumber": 94,
+    "id": "inv-92",
+    "itemNumber": 92,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -2540,8 +2486,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-95",
-    "itemNumber": 95,
+    "id": "inv-93",
+    "itemNumber": 93,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -2567,8 +2513,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-96",
-    "itemNumber": 96,
+    "id": "inv-94",
+    "itemNumber": 94,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2594,8 +2540,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-97",
-    "itemNumber": 97,
+    "id": "inv-95",
+    "itemNumber": 95,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2621,8 +2567,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-98",
-    "itemNumber": 98,
+    "id": "inv-96",
+    "itemNumber": 96,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2648,8 +2594,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-99",
-    "itemNumber": 99,
+    "id": "inv-97",
+    "itemNumber": 97,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2675,8 +2621,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-100",
-    "itemNumber": 100,
+    "id": "inv-98",
+    "itemNumber": 98,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2702,8 +2648,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-101",
-    "itemNumber": 101,
+    "id": "inv-99",
+    "itemNumber": 99,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2729,8 +2675,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-102",
-    "itemNumber": 102,
+    "id": "inv-100",
+    "itemNumber": 100,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2756,8 +2702,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-103",
-    "itemNumber": 103,
+    "id": "inv-101",
+    "itemNumber": 101,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2783,8 +2729,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-104",
-    "itemNumber": 104,
+    "id": "inv-102",
+    "itemNumber": 102,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2810,8 +2756,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-105",
-    "itemNumber": 105,
+    "id": "inv-103",
+    "itemNumber": 103,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2837,8 +2783,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-106",
-    "itemNumber": 106,
+    "id": "inv-104",
+    "itemNumber": 104,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2864,8 +2810,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-107",
-    "itemNumber": 107,
+    "id": "inv-105",
+    "itemNumber": 105,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2891,8 +2837,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-108",
-    "itemNumber": 108,
+    "id": "inv-106",
+    "itemNumber": 106,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2918,8 +2864,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-109",
-    "itemNumber": 109,
+    "id": "inv-107",
+    "itemNumber": 107,
     "setor": "DEA",
     "sala": "133",
     "marca": "POSITIVO",
@@ -2945,8 +2891,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-110",
-    "itemNumber": 110,
+    "id": "inv-108",
+    "itemNumber": 108,
     "setor": "DEA",
     "sala": "133",
     "marca": "SONY VAIO",
@@ -2972,8 +2918,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-111",
-    "itemNumber": 111,
+    "id": "inv-109",
+    "itemNumber": 109,
     "setor": "DEA",
     "sala": "133",
     "marca": "SONY VAIO",
@@ -2999,8 +2945,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-112",
-    "itemNumber": 112,
+    "id": "inv-110",
+    "itemNumber": 110,
     "setor": "DEF",
     "sala": "204",
     "marca": "POSITIVO",
@@ -3026,8 +2972,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-113",
-    "itemNumber": 113,
+    "id": "inv-111",
+    "itemNumber": 111,
     "setor": "DEF",
     "sala": "204",
     "marca": "POSITIVO",
@@ -3053,8 +2999,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-114",
-    "itemNumber": 114,
+    "id": "inv-112",
+    "itemNumber": 112,
     "setor": "DEF",
     "sala": "204",
     "marca": "POSITIVO",
@@ -3080,8 +3026,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-115",
-    "itemNumber": 115,
+    "id": "inv-113",
+    "itemNumber": 113,
     "setor": "DEFIN",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3107,8 +3053,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-116",
-    "itemNumber": 116,
+    "id": "inv-114",
+    "itemNumber": 114,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3134,8 +3080,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-117",
-    "itemNumber": 117,
+    "id": "inv-115",
+    "itemNumber": 115,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3161,8 +3107,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-118",
-    "itemNumber": 118,
+    "id": "inv-116",
+    "itemNumber": 116,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "-",
@@ -3188,8 +3134,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-119",
-    "itemNumber": 119,
+    "id": "inv-117",
+    "itemNumber": 117,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3215,8 +3161,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-120",
-    "itemNumber": 120,
+    "id": "inv-118",
+    "itemNumber": 118,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3242,8 +3188,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-121",
-    "itemNumber": 121,
+    "id": "inv-119",
+    "itemNumber": 119,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3269,8 +3215,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-122",
-    "itemNumber": 122,
+    "id": "inv-120",
+    "itemNumber": 120,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3296,8 +3242,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-123",
-    "itemNumber": 123,
+    "id": "inv-121",
+    "itemNumber": 121,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3323,8 +3269,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-124",
-    "itemNumber": 124,
+    "id": "inv-122",
+    "itemNumber": 122,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "POSITIVO",
@@ -3350,8 +3296,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-125",
-    "itemNumber": 125,
+    "id": "inv-123",
+    "itemNumber": 123,
     "setor": "DEI",
     "sala": "211",
     "marca": "POSITIVO",
@@ -3377,8 +3323,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-126",
-    "itemNumber": 126,
+    "id": "inv-124",
+    "itemNumber": 124,
     "setor": "DEI",
     "sala": "211",
     "marca": "POSITIVO",
@@ -3404,8 +3350,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-127",
-    "itemNumber": 127,
+    "id": "inv-125",
+    "itemNumber": 125,
     "setor": "DEI",
     "sala": "213",
     "marca": "POSITIVO",
@@ -3431,8 +3377,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-128",
-    "itemNumber": 128,
+    "id": "inv-126",
+    "itemNumber": 126,
     "setor": "DEI",
     "sala": "213",
     "marca": "POSITIVO",
@@ -3458,8 +3404,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-129",
-    "itemNumber": 129,
+    "id": "inv-127",
+    "itemNumber": 127,
     "setor": "DEI",
     "sala": "213",
     "marca": "POSITIVO",
@@ -3485,8 +3431,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-130",
-    "itemNumber": 130,
+    "id": "inv-128",
+    "itemNumber": 128,
     "setor": "DGE",
     "sala": "106",
     "marca": "SONY VAIO",
@@ -3512,8 +3458,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-131",
-    "itemNumber": 131,
+    "id": "inv-129",
+    "itemNumber": 129,
     "setor": "DGE",
     "sala": "106",
     "marca": "POSITIVO",
@@ -3539,8 +3485,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-132",
-    "itemNumber": 132,
+    "id": "inv-130",
+    "itemNumber": 130,
     "setor": "DGE",
     "sala": "106",
     "marca": "POSITIVO",
@@ -3566,8 +3512,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-133",
-    "itemNumber": 133,
+    "id": "inv-131",
+    "itemNumber": 131,
     "setor": "DGE",
     "sala": "106",
     "marca": "-",
@@ -3593,8 +3539,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-134",
-    "itemNumber": 134,
+    "id": "inv-132",
+    "itemNumber": 132,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "POSITIVO",
@@ -3620,8 +3566,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-135",
-    "itemNumber": 135,
+    "id": "inv-133",
+    "itemNumber": 133,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "POSITIVO",
@@ -3647,8 +3593,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-136",
-    "itemNumber": 136,
+    "id": "inv-134",
+    "itemNumber": 134,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "POSITIVO",
@@ -3674,8 +3620,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-137",
-    "itemNumber": 137,
+    "id": "inv-135",
+    "itemNumber": 135,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "POSITIVO",
@@ -3701,8 +3647,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-138",
-    "itemNumber": 138,
+    "id": "inv-136",
+    "itemNumber": 136,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "POSITIVO",
@@ -3728,8 +3674,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-139",
-    "itemNumber": 139,
+    "id": "inv-137",
+    "itemNumber": 137,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "POSITIVO",
@@ -3755,8 +3701,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-140",
-    "itemNumber": 140,
+    "id": "inv-138",
+    "itemNumber": 138,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "SONY VAIO",
@@ -3782,8 +3728,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-141",
-    "itemNumber": 141,
+    "id": "inv-139",
+    "itemNumber": 139,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "HP",
@@ -3809,8 +3755,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-142",
-    "itemNumber": 142,
+    "id": "inv-140",
+    "itemNumber": 140,
     "setor": "DRH",
     "sala": "118",
     "marca": "POSITIVO",
@@ -3836,8 +3782,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-143",
-    "itemNumber": 143,
+    "id": "inv-141",
+    "itemNumber": 141,
     "setor": "DRH",
     "sala": "118",
     "marca": "POSITIVO",
@@ -3863,8 +3809,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-144",
-    "itemNumber": 144,
+    "id": "inv-142",
+    "itemNumber": 142,
     "setor": "DRH",
     "sala": "118",
     "marca": "-",
@@ -3890,8 +3836,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-145",
-    "itemNumber": 145,
+    "id": "inv-143",
+    "itemNumber": 143,
     "setor": "DRH",
     "sala": "118",
     "marca": "SONY VAIO",
@@ -3917,8 +3863,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-146",
-    "itemNumber": 146,
+    "id": "inv-144",
+    "itemNumber": 144,
     "setor": "DRH",
     "sala": "118",
     "marca": "POSITIVO",
@@ -3944,8 +3890,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-147",
-    "itemNumber": 147,
+    "id": "inv-145",
+    "itemNumber": 145,
     "setor": "DRH",
     "sala": "118",
     "marca": "ACER",
@@ -3971,8 +3917,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-148",
-    "itemNumber": 148,
+    "id": "inv-146",
+    "itemNumber": 146,
     "setor": "DRH",
     "sala": "121",
     "marca": "ACER",
@@ -3998,8 +3944,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-149",
-    "itemNumber": 149,
+    "id": "inv-147",
+    "itemNumber": 147,
     "setor": "DRH",
     "sala": "121",
     "marca": "POSITIVO",
@@ -4025,8 +3971,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-150",
-    "itemNumber": 150,
+    "id": "inv-148",
+    "itemNumber": 148,
     "setor": "DRH-ARQUIVO",
     "sala": "124",
     "marca": "SONY VAIO",
@@ -4052,8 +3998,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-151",
-    "itemNumber": 151,
+    "id": "inv-149",
+    "itemNumber": 149,
     "setor": "DRH-ARQUIVO",
     "sala": "124",
     "marca": "POSITIVO",
@@ -4079,8 +4025,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-152",
-    "itemNumber": 152,
+    "id": "inv-150",
+    "itemNumber": 150,
     "setor": "DRH-CH",
     "sala": "127",
     "marca": "POSITIVO",
@@ -4106,8 +4052,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-153",
-    "itemNumber": 153,
+    "id": "inv-151",
+    "itemNumber": 151,
     "setor": "DRH-CH",
     "sala": "127",
     "marca": "POSITIVO",
@@ -4133,8 +4079,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-154",
-    "itemNumber": 154,
+    "id": "inv-152",
+    "itemNumber": 152,
     "setor": "DRH-CH",
     "sala": "127",
     "marca": "POSITIVO",
@@ -4160,8 +4106,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-155",
-    "itemNumber": 155,
+    "id": "inv-153",
+    "itemNumber": 153,
     "setor": "DRH-CH",
     "sala": "127",
     "marca": "POSITIVO",
@@ -4187,8 +4133,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-156",
-    "itemNumber": 156,
+    "id": "inv-154",
+    "itemNumber": 154,
     "setor": "DRH-CH",
     "sala": "127",
     "marca": "POSITIVO",
@@ -4214,8 +4160,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-157",
-    "itemNumber": 157,
+    "id": "inv-155",
+    "itemNumber": 155,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "POSITIVO",
@@ -4241,8 +4187,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-158",
-    "itemNumber": 158,
+    "id": "inv-156",
+    "itemNumber": 156,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "ACER",
@@ -4268,8 +4214,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-159",
-    "itemNumber": 159,
+    "id": "inv-157",
+    "itemNumber": 157,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "POSITIVO",
@@ -4295,8 +4241,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-160",
-    "itemNumber": 160,
+    "id": "inv-158",
+    "itemNumber": 158,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "POSITIVO",
@@ -4322,8 +4268,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-161",
-    "itemNumber": 161,
+    "id": "inv-159",
+    "itemNumber": 159,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "POSITIVO",
@@ -4349,8 +4295,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-162",
-    "itemNumber": 162,
+    "id": "inv-160",
+    "itemNumber": 160,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "POSITIVO",
@@ -4376,8 +4322,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-163",
-    "itemNumber": 163,
+    "id": "inv-161",
+    "itemNumber": 161,
     "setor": "DRH-JUNTA",
     "sala": "121",
     "marca": "-",
@@ -4403,8 +4349,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-164",
-    "itemNumber": 164,
+    "id": "inv-162",
+    "itemNumber": 162,
     "setor": "DRH-JUNTA",
     "sala": "121",
     "marca": "POSITIVO",
@@ -4430,8 +4376,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-165",
-    "itemNumber": 165,
+    "id": "inv-163",
+    "itemNumber": 163,
     "setor": "DRH-JUNTA",
     "sala": "121",
     "marca": "POSITIVO",
@@ -4457,8 +4403,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-166",
-    "itemNumber": 166,
+    "id": "inv-164",
+    "itemNumber": 164,
     "setor": "DRH-JUNTA",
     "sala": "121",
     "marca": "ACER",
@@ -4484,8 +4430,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-167",
-    "itemNumber": 167,
+    "id": "inv-165",
+    "itemNumber": 165,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "POSITIVO",
@@ -4511,8 +4457,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-168",
-    "itemNumber": 168,
+    "id": "inv-166",
+    "itemNumber": 166,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "HP",
@@ -4538,8 +4484,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-169",
-    "itemNumber": 169,
+    "id": "inv-167",
+    "itemNumber": 167,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "HP",
@@ -4565,8 +4511,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-170",
-    "itemNumber": 170,
+    "id": "inv-168",
+    "itemNumber": 168,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "POSITIVO",
@@ -4592,8 +4538,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-171",
-    "itemNumber": 171,
+    "id": "inv-169",
+    "itemNumber": 169,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "POSITIVO",
@@ -4619,8 +4565,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-172",
-    "itemNumber": 172,
+    "id": "inv-170",
+    "itemNumber": 170,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "POSITIVO",
@@ -4646,8 +4592,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-173",
-    "itemNumber": 173,
+    "id": "inv-171",
+    "itemNumber": 171,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "POSITIVO",
@@ -4673,8 +4619,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-174",
-    "itemNumber": 174,
+    "id": "inv-172",
+    "itemNumber": 172,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "POSITIVO",
@@ -4700,8 +4646,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-175",
-    "itemNumber": 175,
+    "id": "inv-173",
+    "itemNumber": 173,
     "setor": "DRH-REDACAO",
     "sala": "118",
     "marca": "POSITIVO",
@@ -4727,8 +4673,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-176",
-    "itemNumber": 176,
+    "id": "inv-174",
+    "itemNumber": 174,
     "setor": "DRH-REDACAO",
     "sala": "118",
     "marca": "POSITIVO",
@@ -4754,8 +4700,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-177",
-    "itemNumber": 177,
+    "id": "inv-175",
+    "itemNumber": 175,
     "setor": "DRH-REDACAO",
     "sala": "118",
     "marca": "POSITIVO",
@@ -4781,8 +4727,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-178",
-    "itemNumber": 178,
+    "id": "inv-176",
+    "itemNumber": 176,
     "setor": "EJA",
     "sala": "215",
     "marca": "POSITIVO",
@@ -4808,8 +4754,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-179",
-    "itemNumber": 179,
+    "id": "inv-177",
+    "itemNumber": 177,
     "setor": "FARDAMENTO",
     "sala": "114",
     "marca": "HP",
@@ -4835,8 +4781,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-180",
-    "itemNumber": 180,
+    "id": "inv-178",
+    "itemNumber": 178,
     "setor": "FARDAMENTO",
     "sala": "114",
     "marca": "HP",
@@ -4862,8 +4808,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-181",
-    "itemNumber": 181,
+    "id": "inv-179",
+    "itemNumber": 179,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "POSITIVO",
@@ -4889,8 +4835,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-182",
-    "itemNumber": 182,
+    "id": "inv-180",
+    "itemNumber": 180,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "POSITIVO",
@@ -4916,8 +4862,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-183",
-    "itemNumber": 183,
+    "id": "inv-181",
+    "itemNumber": 181,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "POSITIVO",
@@ -4943,8 +4889,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-184",
-    "itemNumber": 184,
+    "id": "inv-182",
+    "itemNumber": 182,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "POSITIVO",
@@ -4970,8 +4916,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-185",
-    "itemNumber": 185,
+    "id": "inv-183",
+    "itemNumber": 183,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "POSITIVO",
@@ -4997,8 +4943,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-186",
-    "itemNumber": 186,
+    "id": "inv-184",
+    "itemNumber": 184,
     "setor": "GABINETE",
     "sala": "228",
     "marca": "SONY VAIO",
@@ -5024,8 +4970,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-187",
-    "itemNumber": 187,
+    "id": "inv-185",
+    "itemNumber": 185,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5051,8 +4997,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-188",
-    "itemNumber": 188,
+    "id": "inv-186",
+    "itemNumber": 186,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5078,8 +5024,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-189",
-    "itemNumber": 189,
+    "id": "inv-187",
+    "itemNumber": 187,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5105,8 +5051,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-190",
-    "itemNumber": 190,
+    "id": "inv-188",
+    "itemNumber": 188,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5132,8 +5078,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-191",
-    "itemNumber": 191,
+    "id": "inv-189",
+    "itemNumber": 189,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5159,8 +5105,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-192",
-    "itemNumber": 192,
+    "id": "inv-190",
+    "itemNumber": 190,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5186,8 +5132,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-193",
-    "itemNumber": 193,
+    "id": "inv-191",
+    "itemNumber": 191,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5213,8 +5159,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-194",
-    "itemNumber": 194,
+    "id": "inv-192",
+    "itemNumber": 192,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5240,8 +5186,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-195",
-    "itemNumber": 195,
+    "id": "inv-193",
+    "itemNumber": 193,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5267,8 +5213,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-196",
-    "itemNumber": 196,
+    "id": "inv-194",
+    "itemNumber": 194,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5294,8 +5240,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-197",
-    "itemNumber": 197,
+    "id": "inv-195",
+    "itemNumber": 195,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5321,8 +5267,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-198",
-    "itemNumber": 198,
+    "id": "inv-196",
+    "itemNumber": 196,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5348,8 +5294,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-199",
-    "itemNumber": 199,
+    "id": "inv-197",
+    "itemNumber": 197,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5375,8 +5321,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-200",
-    "itemNumber": 200,
+    "id": "inv-198",
+    "itemNumber": 198,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5402,8 +5348,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-201",
-    "itemNumber": 201,
+    "id": "inv-199",
+    "itemNumber": 199,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5429,8 +5375,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-202",
-    "itemNumber": 202,
+    "id": "inv-200",
+    "itemNumber": 200,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5456,8 +5402,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-203",
-    "itemNumber": 203,
+    "id": "inv-201",
+    "itemNumber": 201,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5483,8 +5429,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-204",
-    "itemNumber": 204,
+    "id": "inv-202",
+    "itemNumber": 202,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "HP",
@@ -5510,8 +5456,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-205",
-    "itemNumber": 205,
+    "id": "inv-203",
+    "itemNumber": 203,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5537,8 +5483,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-206",
-    "itemNumber": 206,
+    "id": "inv-204",
+    "itemNumber": 204,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "-",
@@ -5564,8 +5510,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-207",
-    "itemNumber": 207,
+    "id": "inv-205",
+    "itemNumber": 205,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5591,8 +5537,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-208",
-    "itemNumber": 208,
+    "id": "inv-206",
+    "itemNumber": 206,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5618,8 +5564,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-209",
-    "itemNumber": 209,
+    "id": "inv-207",
+    "itemNumber": 207,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5645,8 +5591,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-210",
-    "itemNumber": 210,
+    "id": "inv-208",
+    "itemNumber": 208,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "SONY VAIO",
@@ -5672,8 +5618,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-211",
-    "itemNumber": 211,
+    "id": "inv-209",
+    "itemNumber": 209,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5699,8 +5645,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-212",
-    "itemNumber": 212,
+    "id": "inv-210",
+    "itemNumber": 210,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5726,8 +5672,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-213",
-    "itemNumber": 213,
+    "id": "inv-211",
+    "itemNumber": 211,
     "setor": "NUTRIÇÃO",
     "sala": "113",
     "marca": "POSITIVO",
@@ -5753,8 +5699,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-214",
-    "itemNumber": 214,
+    "id": "inv-212",
+    "itemNumber": 212,
     "setor": "OUVIDORIA",
     "sala": "116",
     "marca": "HP",
@@ -5780,8 +5726,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-215",
-    "itemNumber": 215,
+    "id": "inv-213",
+    "itemNumber": 213,
     "setor": "PASSE LIVRE",
     "sala": "114",
     "marca": "HP",
@@ -5807,8 +5753,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-216",
-    "itemNumber": 216,
+    "id": "inv-214",
+    "itemNumber": 214,
     "setor": "PASSE LIVRE",
     "sala": "114",
     "marca": "HP",
@@ -5834,8 +5780,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-217",
-    "itemNumber": 217,
+    "id": "inv-215",
+    "itemNumber": 215,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -5861,8 +5807,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-218",
-    "itemNumber": 218,
+    "id": "inv-216",
+    "itemNumber": 216,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -5888,8 +5834,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-219",
-    "itemNumber": 219,
+    "id": "inv-217",
+    "itemNumber": 217,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -5915,8 +5861,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-220",
-    "itemNumber": 220,
+    "id": "inv-218",
+    "itemNumber": 218,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -5942,8 +5888,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-221",
-    "itemNumber": 221,
+    "id": "inv-219",
+    "itemNumber": 219,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -5969,8 +5915,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-222",
-    "itemNumber": 222,
+    "id": "inv-220",
+    "itemNumber": 220,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -5996,8 +5942,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-223",
-    "itemNumber": 223,
+    "id": "inv-221",
+    "itemNumber": 221,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -6023,8 +5969,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-224",
-    "itemNumber": 224,
+    "id": "inv-222",
+    "itemNumber": 222,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -6050,8 +5996,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-225",
-    "itemNumber": 225,
+    "id": "inv-223",
+    "itemNumber": 223,
     "setor": "PAT",
     "sala": "130",
     "marca": "POSITIVO",
@@ -6077,8 +6023,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-226",
-    "itemNumber": 226,
+    "id": "inv-224",
+    "itemNumber": 224,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6104,8 +6050,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-227",
-    "itemNumber": 227,
+    "id": "inv-225",
+    "itemNumber": 225,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6131,8 +6077,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-228",
-    "itemNumber": 228,
+    "id": "inv-226",
+    "itemNumber": 226,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6158,8 +6104,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-229",
-    "itemNumber": 229,
+    "id": "inv-227",
+    "itemNumber": 227,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6185,8 +6131,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-230",
-    "itemNumber": 230,
+    "id": "inv-228",
+    "itemNumber": 228,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6212,8 +6158,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-231",
-    "itemNumber": 231,
+    "id": "inv-229",
+    "itemNumber": 229,
     "setor": "RECEPCAO",
     "sala": "-",
     "marca": "HP",
@@ -6239,8 +6185,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-232",
-    "itemNumber": 232,
+    "id": "inv-230",
+    "itemNumber": 230,
     "setor": "RECEPÇÃO GABINETE",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6266,8 +6212,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-233",
-    "itemNumber": 233,
+    "id": "inv-231",
+    "itemNumber": 231,
     "setor": "RECEPÇÃO GABINETE",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6293,8 +6239,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-234",
-    "itemNumber": 234,
+    "id": "inv-232",
+    "itemNumber": 232,
     "setor": "SAAG",
     "sala": "301",
     "marca": "SONY VAIO",
@@ -6320,8 +6266,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-235",
-    "itemNumber": 235,
+    "id": "inv-233",
+    "itemNumber": 233,
     "setor": "SAAG",
     "sala": "302",
     "marca": "POSITIVO",
@@ -6347,8 +6293,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-236",
-    "itemNumber": 236,
+    "id": "inv-234",
+    "itemNumber": 234,
     "setor": "SAAG RECEPÇÃO",
     "sala": "-",
     "marca": "POSITIVO",
@@ -6374,8 +6320,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-237",
-    "itemNumber": 237,
+    "id": "inv-235",
+    "itemNumber": 235,
     "setor": "SAAG/DAG",
     "sala": "302",
     "marca": "POSITIVO",
@@ -6401,8 +6347,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-238",
-    "itemNumber": 238,
+    "id": "inv-236",
+    "itemNumber": 236,
     "setor": "SAGE",
     "sala": "303",
     "marca": "ACER",
@@ -6428,8 +6374,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-239",
-    "itemNumber": 239,
+    "id": "inv-237",
+    "itemNumber": 237,
     "setor": "SAGE RECEPÇÃO",
     "sala": "-",
     "marca": "HP",
@@ -6455,8 +6401,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-240",
-    "itemNumber": 240,
+    "id": "inv-238",
+    "itemNumber": 238,
     "setor": "SAGP",
     "sala": "205",
     "marca": "POSITIVO",
@@ -6482,8 +6428,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-241",
-    "itemNumber": 241,
+    "id": "inv-239",
+    "itemNumber": 239,
     "setor": "SAGP",
     "sala": "205",
     "marca": "POSITIVO",
@@ -6509,8 +6455,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-242",
-    "itemNumber": 242,
+    "id": "inv-240",
+    "itemNumber": 240,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6536,8 +6482,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-243",
-    "itemNumber": 243,
+    "id": "inv-241",
+    "itemNumber": 241,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6563,8 +6509,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-244",
-    "itemNumber": 244,
+    "id": "inv-242",
+    "itemNumber": 242,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6590,8 +6536,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-245",
-    "itemNumber": 245,
+    "id": "inv-243",
+    "itemNumber": 243,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6617,8 +6563,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-246",
-    "itemNumber": 246,
+    "id": "inv-244",
+    "itemNumber": 244,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6644,8 +6590,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-247",
-    "itemNumber": 247,
+    "id": "inv-245",
+    "itemNumber": 245,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6671,8 +6617,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-248",
-    "itemNumber": 248,
+    "id": "inv-246",
+    "itemNumber": 246,
     "setor": "SAPEF",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6698,8 +6644,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-249",
-    "itemNumber": 249,
+    "id": "inv-247",
+    "itemNumber": 247,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "POSITIVO",
@@ -6725,8 +6671,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-250",
-    "itemNumber": 250,
+    "id": "inv-248",
+    "itemNumber": 248,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "POSITIVO",
@@ -6752,8 +6698,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-251",
-    "itemNumber": 251,
+    "id": "inv-249",
+    "itemNumber": 249,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "POSITIVO",
@@ -6779,8 +6725,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-252",
-    "itemNumber": 252,
+    "id": "inv-250",
+    "itemNumber": 250,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "POSITIVO",
@@ -6806,8 +6752,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-253",
-    "itemNumber": 253,
+    "id": "inv-251",
+    "itemNumber": 251,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "POSITIVO",
@@ -6833,8 +6779,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-254",
-    "itemNumber": 254,
+    "id": "inv-252",
+    "itemNumber": 252,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "POSITIVO",
@@ -6860,8 +6806,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-255",
-    "itemNumber": 255,
+    "id": "inv-253",
+    "itemNumber": 253,
     "setor": "SCED",
     "sala": "209",
     "marca": "POSITIVO",
@@ -6887,8 +6833,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-256",
-    "itemNumber": 256,
+    "id": "inv-254",
+    "itemNumber": 254,
     "setor": "SCED",
     "sala": "209",
     "marca": "-",
@@ -6914,8 +6860,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-257",
-    "itemNumber": 257,
+    "id": "inv-255",
+    "itemNumber": 255,
     "setor": "SEE",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6941,8 +6887,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-258",
-    "itemNumber": 258,
+    "id": "inv-256",
+    "itemNumber": 256,
     "setor": "SEE",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6968,8 +6914,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-259",
-    "itemNumber": 259,
+    "id": "inv-257",
+    "itemNumber": 257,
     "setor": "SEE",
     "sala": "217",
     "marca": "POSITIVO",
@@ -6995,8 +6941,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-260",
-    "itemNumber": 260,
+    "id": "inv-258",
+    "itemNumber": 258,
     "setor": "SEE",
     "sala": "217",
     "marca": "HP",
@@ -7022,8 +6968,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-261",
-    "itemNumber": 261,
+    "id": "inv-259",
+    "itemNumber": 259,
     "setor": "SEE",
     "sala": "217",
     "marca": "POSITIVO",
@@ -7049,8 +6995,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-262",
-    "itemNumber": 262,
+    "id": "inv-260",
+    "itemNumber": 260,
     "setor": "SEE",
     "sala": "217",
     "marca": "SONY VAIO",
@@ -7076,8 +7022,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-263",
-    "itemNumber": 263,
+    "id": "inv-261",
+    "itemNumber": 261,
     "setor": "SEE",
     "sala": "217",
     "marca": "POSITIVO",
@@ -7103,8 +7049,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-264",
-    "itemNumber": 264,
+    "id": "inv-262",
+    "itemNumber": 262,
     "setor": "SELETIVOS",
     "sala": "126",
     "marca": "POSITIVO",
@@ -7130,8 +7076,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-265",
-    "itemNumber": 265,
+    "id": "inv-263",
+    "itemNumber": 263,
     "setor": "SELETIVOS",
     "sala": "126",
     "marca": "POSITIVO",
@@ -7157,8 +7103,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-266",
-    "itemNumber": 266,
+    "id": "inv-264",
+    "itemNumber": 264,
     "setor": "SELETIVOS",
     "sala": "126",
     "marca": "POSITIVO",
@@ -7184,8 +7130,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-267",
-    "itemNumber": 267,
+    "id": "inv-265",
+    "itemNumber": 265,
     "setor": "SETI",
     "sala": "208",
     "marca": "POSITIVO",
@@ -7211,8 +7157,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-268",
-    "itemNumber": 268,
+    "id": "inv-266",
+    "itemNumber": 266,
     "setor": "SETI",
     "sala": "208",
     "marca": "SONY VAIO",
@@ -7238,8 +7184,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-269",
-    "itemNumber": 269,
+    "id": "inv-267",
+    "itemNumber": 267,
     "setor": "SETI",
     "sala": "208",
     "marca": "POSITIVO",
@@ -7265,8 +7211,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-270",
-    "itemNumber": 270,
+    "id": "inv-268",
+    "itemNumber": 268,
     "setor": "SETI",
     "sala": "208",
     "marca": "POSITIVO",
@@ -7292,8 +7238,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-271",
-    "itemNumber": 271,
+    "id": "inv-269",
+    "itemNumber": 269,
     "setor": "SPAEF",
     "sala": "206",
     "marca": "POSITIVO",
@@ -7319,8 +7265,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-272",
-    "itemNumber": 272,
+    "id": "inv-270",
+    "itemNumber": 270,
     "setor": "SPAEF",
     "sala": "206",
     "marca": "POSITIVO",
@@ -7346,8 +7292,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-273",
-    "itemNumber": 273,
+    "id": "inv-271",
+    "itemNumber": 271,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "POSITIVO",
@@ -7373,8 +7319,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-274",
-    "itemNumber": 274,
+    "id": "inv-272",
+    "itemNumber": 272,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "POSITIVO",
@@ -7400,8 +7346,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-275",
-    "itemNumber": 275,
+    "id": "inv-273",
+    "itemNumber": 273,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "POSITIVO",
@@ -7427,8 +7373,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-276",
-    "itemNumber": 276,
+    "id": "inv-274",
+    "itemNumber": 274,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "SONY VAIO",
@@ -7454,8 +7400,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-277",
-    "itemNumber": 277,
+    "id": "inv-275",
+    "itemNumber": 275,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "POSITIVO",
@@ -7481,8 +7427,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-278",
-    "itemNumber": 278,
+    "id": "inv-276",
+    "itemNumber": 276,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "-",
@@ -7508,8 +7454,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-279",
-    "itemNumber": 279,
+    "id": "inv-277",
+    "itemNumber": 277,
     "setor": "SPAEI-DEI",
     "sala": "212",
     "marca": "-",
@@ -7535,8 +7481,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-280",
-    "itemNumber": 280,
+    "id": "inv-278",
+    "itemNumber": 278,
     "setor": "TRANSPORTE",
     "sala": "112",
     "marca": "POSITIVO",
@@ -7562,8 +7508,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-281",
-    "itemNumber": 281,
+    "id": "inv-279",
+    "itemNumber": 279,
     "setor": "TRANSPORTE",
     "sala": "112",
     "marca": "POSITIVO",
@@ -7589,8 +7535,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-282",
-    "itemNumber": 282,
+    "id": "inv-280",
+    "itemNumber": 280,
     "setor": "TRANSPORTE",
     "sala": "112",
     "marca": "POSITIVO",
@@ -7616,8 +7562,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-283",
-    "itemNumber": 283,
+    "id": "inv-281",
+    "itemNumber": 281,
     "setor": "TRANSPORTE",
     "sala": "112",
     "marca": "POSITIVO",
@@ -7643,8 +7589,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-284",
-    "itemNumber": 284,
+    "id": "inv-282",
+    "itemNumber": 282,
     "setor": "TRANSPORTE",
     "sala": "112",
     "marca": "POSITIVO",
@@ -7670,8 +7616,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-285",
-    "itemNumber": 285,
+    "id": "inv-283",
+    "itemNumber": 283,
     "setor": "TRANSPORTE",
     "sala": "112",
     "marca": "POSITIVO",
@@ -7697,8 +7643,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-286",
-    "itemNumber": 286,
+    "id": "inv-284",
+    "itemNumber": 284,
     "setor": "UGST",
     "sala": "129",
     "marca": "POSITIVO",
@@ -7724,8 +7670,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-287",
-    "itemNumber": 287,
+    "id": "inv-285",
+    "itemNumber": 285,
     "setor": "UGST",
     "sala": "129",
     "marca": "POSITIVO",
@@ -7751,8 +7697,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-288",
-    "itemNumber": 288,
+    "id": "inv-286",
+    "itemNumber": 286,
     "setor": "UGST",
     "sala": "129",
     "marca": "POSITIVO",
@@ -7778,8 +7724,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-289",
-    "itemNumber": 289,
+    "id": "inv-287",
+    "itemNumber": 287,
     "setor": "UGST",
     "sala": "129",
     "marca": "POSITIVO",
@@ -7805,8 +7751,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-290",
-    "itemNumber": 290,
+    "id": "inv-288",
+    "itemNumber": 288,
     "setor": "UGST",
     "sala": "129",
     "marca": "POSITIVO",
@@ -7832,8 +7778,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-291",
-    "itemNumber": 291,
+    "id": "inv-289",
+    "itemNumber": 289,
     "setor": "UTCI",
     "sala": "132",
     "marca": "POSITIVO",
@@ -7859,8 +7805,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-292",
-    "itemNumber": 292,
+    "id": "inv-290",
+    "itemNumber": 290,
     "setor": "UTCI",
     "sala": "132",
     "marca": "SONY VAIO",
@@ -7886,8 +7832,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-293",
-    "itemNumber": 293,
+    "id": "inv-291",
+    "itemNumber": 291,
     "setor": "UTCI",
     "sala": "132",
     "marca": "POSITIVO",
@@ -7913,8 +7859,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-294",
-    "itemNumber": 294,
+    "id": "inv-292",
+    "itemNumber": 292,
     "setor": "UTCI",
     "sala": "132",
     "marca": "POSITIVO",
@@ -7940,8 +7886,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-295",
-    "itemNumber": 295,
+    "id": "inv-293",
+    "itemNumber": 293,
     "setor": "UTCI",
     "sala": "132",
     "marca": "POSITIVO",
@@ -7967,8 +7913,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-296",
-    "itemNumber": 296,
+    "id": "inv-294",
+    "itemNumber": 294,
     "setor": "UTCI",
     "sala": "132",
     "marca": "POSITIVO",
@@ -7994,8 +7940,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-297",
-    "itemNumber": 297,
+    "id": "inv-295",
+    "itemNumber": 295,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -8021,8 +7967,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-298",
-    "itemNumber": 298,
+    "id": "inv-296",
+    "itemNumber": 296,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -8048,8 +7994,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-299",
-    "itemNumber": 299,
+    "id": "inv-297",
+    "itemNumber": 297,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -8075,8 +8021,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-300",
-    "itemNumber": 300,
+    "id": "inv-298",
+    "itemNumber": 298,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -8102,8 +8048,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-301",
-    "itemNumber": 301,
+    "id": "inv-299",
+    "itemNumber": 299,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -8129,8 +8075,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-302",
-    "itemNumber": 302,
+    "id": "inv-300",
+    "itemNumber": 300,
     "setor": "APA",
     "sala": "233",
     "marca": "CANON",
@@ -8154,8 +8100,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-303",
-    "itemNumber": 303,
+    "id": "inv-301",
+    "itemNumber": 301,
     "setor": "APOIO GABINETE",
     "sala": "231",
     "marca": "HP",
@@ -8179,8 +8125,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-304",
-    "itemNumber": 304,
+    "id": "inv-302",
+    "itemNumber": 302,
     "setor": "ASCOM",
     "sala": "227",
     "marca": "CANON",
@@ -8204,8 +8150,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-305",
-    "itemNumber": 305,
+    "id": "inv-303",
+    "itemNumber": 303,
     "setor": "CENSO",
     "sala": "134",
     "marca": "CANON",
@@ -8229,8 +8175,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-306",
-    "itemNumber": 306,
+    "id": "inv-304",
+    "itemNumber": 304,
     "setor": "COAPC",
     "sala": "109",
     "marca": "CANON",
@@ -8254,8 +8200,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-307",
-    "itemNumber": 307,
+    "id": "inv-305",
+    "itemNumber": 305,
     "setor": "COAPC",
     "sala": "109",
     "marca": "CANON",
@@ -8279,8 +8225,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-308",
-    "itemNumber": 308,
+    "id": "inv-306",
+    "itemNumber": 306,
     "setor": "COAPC",
     "sala": "109",
     "marca": "HP",
@@ -8304,8 +8250,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-309",
-    "itemNumber": 309,
+    "id": "inv-307",
+    "itemNumber": 307,
     "setor": "COPHEP",
     "sala": "125",
     "marca": "HP",
@@ -8329,8 +8275,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-310",
-    "itemNumber": 310,
+    "id": "inv-308",
+    "itemNumber": 308,
     "setor": "DAE",
     "sala": "205",
     "marca": "CANON",
@@ -8354,8 +8300,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-311",
-    "itemNumber": 311,
+    "id": "inv-309",
+    "itemNumber": 309,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -8379,8 +8325,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-312",
-    "itemNumber": 312,
+    "id": "inv-310",
+    "itemNumber": 310,
     "setor": "DAE/BOLSA FAMILIA",
     "sala": "111",
     "marca": "HP",
@@ -8404,8 +8350,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-313",
-    "itemNumber": 313,
+    "id": "inv-311",
+    "itemNumber": 311,
     "setor": "DAE/PJE",
     "sala": "101",
     "marca": "HP",
@@ -8429,8 +8375,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-314",
-    "itemNumber": 314,
+    "id": "inv-312",
+    "itemNumber": 312,
     "setor": "DAE/PJE",
     "sala": "101",
     "marca": "HP",
@@ -8454,8 +8400,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-315",
-    "itemNumber": 315,
+    "id": "inv-313",
+    "itemNumber": 313,
     "setor": "DAE/TRIBUTO",
     "sala": "110",
     "marca": "HP",
@@ -8479,8 +8425,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-316",
-    "itemNumber": 316,
+    "id": "inv-314",
+    "itemNumber": 314,
     "setor": "DAG",
     "sala": "220",
     "marca": "CANON",
@@ -8504,8 +8450,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-317",
-    "itemNumber": 317,
+    "id": "inv-315",
+    "itemNumber": 315,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -8529,8 +8475,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-318",
-    "itemNumber": 318,
+    "id": "inv-316",
+    "itemNumber": 316,
     "setor": "DEA",
     "sala": "133",
     "marca": "HP",
@@ -8554,8 +8500,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-319",
-    "itemNumber": 319,
+    "id": "inv-317",
+    "itemNumber": 317,
     "setor": "DEI",
     "sala": "213",
     "marca": "CANON",
@@ -8579,8 +8525,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-320",
-    "itemNumber": 320,
+    "id": "inv-318",
+    "itemNumber": 318,
     "setor": "DGE",
     "sala": "106",
     "marca": "HP",
@@ -8604,8 +8550,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-321",
-    "itemNumber": 321,
+    "id": "inv-319",
+    "itemNumber": 319,
     "setor": "DGE/SNOE",
     "sala": "104",
     "marca": "HP",
@@ -8629,8 +8575,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-322",
-    "itemNumber": 322,
+    "id": "inv-320",
+    "itemNumber": 320,
     "setor": "DRH-ARQUIVO",
     "sala": "124",
     "marca": "CANON",
@@ -8654,8 +8600,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-323",
-    "itemNumber": 323,
+    "id": "inv-321",
+    "itemNumber": 321,
     "setor": "DRH-CH",
     "sala": "126/127",
     "marca": "CANON",
@@ -8679,8 +8625,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-324",
-    "itemNumber": 324,
+    "id": "inv-322",
+    "itemNumber": 322,
     "setor": "DRH-ESTAGIARIOS",
     "sala": "119",
     "marca": "CANON",
@@ -8704,8 +8650,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-325",
-    "itemNumber": 325,
+    "id": "inv-323",
+    "itemNumber": 323,
     "setor": "DRH-PROCESSOS",
     "sala": "122",
     "marca": "CANON",
@@ -8729,8 +8675,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-326",
-    "itemNumber": 326,
+    "id": "inv-324",
+    "itemNumber": 324,
     "setor": "DRH-REDACAO",
     "sala": "118",
     "marca": "CANON",
@@ -8754,8 +8700,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-327",
-    "itemNumber": 327,
+    "id": "inv-325",
+    "itemNumber": 325,
     "setor": "FOLHA",
     "sala": "117",
     "marca": "CANON",
@@ -8779,8 +8725,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-328",
-    "itemNumber": 328,
+    "id": "inv-326",
+    "itemNumber": 326,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "CANON",
@@ -8804,8 +8750,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-329",
-    "itemNumber": 329,
+    "id": "inv-327",
+    "itemNumber": 327,
     "setor": "INFORMÁTICA",
     "sala": "131",
     "marca": "CANON",
@@ -8829,8 +8775,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-330",
-    "itemNumber": 330,
+    "id": "inv-328",
+    "itemNumber": 328,
     "setor": "OUVIDORIA",
     "sala": "116",
     "marca": "HP",
@@ -8854,8 +8800,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-331",
-    "itemNumber": 331,
+    "id": "inv-329",
+    "itemNumber": 329,
     "setor": "PAT",
     "sala": "130",
     "marca": "HP",
@@ -8879,8 +8825,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-332",
-    "itemNumber": 332,
+    "id": "inv-330",
+    "itemNumber": 330,
     "setor": "PROTOCOLO",
     "sala": "-",
     "marca": "HP",
@@ -8904,8 +8850,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-333",
-    "itemNumber": 333,
+    "id": "inv-331",
+    "itemNumber": 331,
     "setor": "SAAG",
     "sala": "301",
     "marca": "CANON",
@@ -8929,8 +8875,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-334",
-    "itemNumber": 334,
+    "id": "inv-332",
+    "itemNumber": 332,
     "setor": "SAGE",
     "sala": "303",
     "marca": "HP",
@@ -8954,8 +8900,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-335",
-    "itemNumber": 335,
+    "id": "inv-333",
+    "itemNumber": 333,
     "setor": "SAPEF",
     "sala": "218",
     "marca": "CANON",
@@ -8979,8 +8925,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-336",
-    "itemNumber": 336,
+    "id": "inv-334",
+    "itemNumber": 334,
     "setor": "UGCST",
     "sala": "129",
     "marca": "HP",
@@ -9004,8 +8950,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-337",
-    "itemNumber": 337,
+    "id": "inv-335",
+    "itemNumber": 335,
     "setor": "UTCI",
     "sala": "132",
     "marca": "HP",
@@ -9029,8 +8975,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-338",
-    "itemNumber": 338,
+    "id": "inv-336",
+    "itemNumber": 336,
     "setor": "-",
     "sala": "226",
     "marca": "CANON",
@@ -9054,8 +9000,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-339",
-    "itemNumber": 339,
+    "id": "inv-337",
+    "itemNumber": 337,
     "setor": "-",
     "sala": "114",
     "marca": "HP",
@@ -9079,8 +9025,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-340",
-    "itemNumber": 340,
+    "id": "inv-338",
+    "itemNumber": 338,
     "setor": "-",
     "sala": "226",
     "marca": "HP",
@@ -9104,8 +9050,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-341",
-    "itemNumber": 341,
+    "id": "inv-339",
+    "itemNumber": 339,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "HP",
@@ -9129,8 +9075,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-342",
-    "itemNumber": 342,
+    "id": "inv-340",
+    "itemNumber": 340,
     "setor": "DEFIN-PRESTAÇÃO",
     "sala": "222",
     "marca": "HP",
@@ -9154,8 +9100,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "09/12/2026 12:35"
   },
   {
-    "id": "inv-343",
-    "itemNumber": 343,
+    "id": "inv-341",
+    "itemNumber": 341,
     "setor": "SAGP",
     "sala": "205",
     "marca": "SONY VAIO",
@@ -9181,8 +9127,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-344",
-    "itemNumber": 344,
+    "id": "inv-342",
+    "itemNumber": 342,
     "setor": "SAGP",
     "sala": "205",
     "marca": "SONY VAIO",
@@ -9208,8 +9154,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-345",
-    "itemNumber": 345,
+    "id": "inv-343",
+    "itemNumber": 343,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9235,8 +9181,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-346",
-    "itemNumber": 346,
+    "id": "inv-344",
+    "itemNumber": 344,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9262,8 +9208,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-347",
-    "itemNumber": 347,
+    "id": "inv-345",
+    "itemNumber": 345,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9289,8 +9235,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-348",
-    "itemNumber": 348,
+    "id": "inv-346",
+    "itemNumber": 346,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9316,8 +9262,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-349",
-    "itemNumber": 349,
+    "id": "inv-347",
+    "itemNumber": 347,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9343,8 +9289,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-350",
-    "itemNumber": 350,
+    "id": "inv-348",
+    "itemNumber": 348,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9370,8 +9316,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-351",
-    "itemNumber": 351,
+    "id": "inv-349",
+    "itemNumber": 349,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "POSITIVO",
@@ -9397,8 +9343,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-352",
-    "itemNumber": 352,
+    "id": "inv-350",
+    "itemNumber": 350,
     "setor": "DEFIN",
     "sala": "222",
     "marca": "POSITIVO",
@@ -9424,8 +9370,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-353",
-    "itemNumber": 353,
+    "id": "inv-351",
+    "itemNumber": 351,
     "setor": "DEFIN",
     "sala": "222",
     "marca": "POSITIVO",
@@ -9451,8 +9397,8 @@ export const INITIAL_INVENTORY_ITEMS: InventoryItem[] = [
     "updatedAt": "10/12/2026 10:15"
   },
   {
-    "id": "inv-354",
-    "itemNumber": 354,
+    "id": "inv-352",
+    "itemNumber": 352,
     "setor": "DEFIN",
     "sala": "221",
     "marca": "CANON",

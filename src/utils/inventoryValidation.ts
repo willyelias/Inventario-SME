@@ -162,7 +162,7 @@ export function deduplicateInventory(items: InventoryItem[]): InventoryItem[] {
  * Reconcilia os itens existentes com os dados importados de uma planilha:
  * - Atualiza registros existentes (mantendo ID estável e assinaturas)
  * - Inclui como novos os registros que faltavam no inventário (sem descartar linhas)
- * - Preserva os itens existentes que não vieram na planilha
+ * - Remove os itens existentes que não vieram na planilha (espelhando inclusões e exclusões)
  * - Elimina duplicações e assegura numeração contínua
  */
 export function reconcileInventory(
@@ -173,6 +173,7 @@ export function reconcileInventory(
   processedCount: number;
   updatedCount: number;
   addedCount: number;
+  removedCount: number;
   unchangedCount: number;
 } {
   // 1. Filtrar registros corrompidos/duplicatas antigas (como 'row-*')
@@ -362,12 +363,10 @@ export function reconcileInventory(
     }
   }
 
-  // 3. Preservar itens existentes que NÃO vieram na planilha importada
-  for (const existing of cleanExisting) {
-    if (!matchedExistingIds.has(existing.id)) {
-      finalItems.push(existing);
-    }
-  }
+  // 3. Contabilizar itens existentes que não vieram na planilha (removidos para espelhar a planilha)
+  const removedCount = cleanExisting.filter(
+    (existing) => !matchedExistingIds.has(existing.id)
+  ).length;
 
   // 4. Garantir deduplicação final
   const dedupedFinal = deduplicateInventory(finalItems);
@@ -393,6 +392,7 @@ export function reconcileInventory(
     processedCount: cleanIncoming.length,
     updatedCount,
     addedCount,
+    removedCount,
     unchangedCount
   };
 }

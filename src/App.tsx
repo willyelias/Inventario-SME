@@ -51,8 +51,8 @@ import {
   isPrinterItem
 } from './utils/inventoryValidation';
 
-const CURRENT_DATA_VERSION = 'v10_2026_12_10';
-const STORAGE_KEY_ITEMS = 'inventario_ti_items_v10';
+const CURRENT_DATA_VERSION = 'v11_2026_12_10';
+const STORAGE_KEY_ITEMS = 'inventario_ti_items_v11';
 const STORAGE_KEY_DATA_VERSION = 'inventario_ti_data_version';
 const STORAGE_KEY_CONFIG = 'inventario_ti_sheets_config_v1';
 
@@ -409,8 +409,8 @@ export default function App() {
       throw new Error('Nenhum dado de inventário encontrado dentro do arquivo Excel selecionado.');
     }
 
-    // 1. Reconciliação inteligente: Atualiza apenas equipamentos com alteração real e inclui os novos
-    const { reconciled, processedCount, updatedCount, addedCount } = reconcileInventory(items, importedItems);
+    // 1. Reconciliação inteligente: Atualiza alterados, inclui novos e remove os ausentes na planilha
+    const { reconciled, processedCount, updatedCount, addedCount, removedCount } = reconcileInventory(items, importedItems);
 
     // 2. Atualiza estado React imediatamente
     setItems(reconciled);
@@ -424,9 +424,9 @@ export default function App() {
     const impCount = reconciled.filter(isPrinterItem);
 
     const summaryMsg =
-      updatedCount === 0 && addedCount === 0
-        ? `Planilha processada (${processedCount} linhas): nenhuma alteração ou inclusão encontrada (total: ${reconciled.length} itens).`
-        : `Planilha processada (${processedCount} linhas): ${updatedCount} alterado(s) e ${addedCount} novo(s) incluído(s) (total: ${reconciled.length} itens).`;
+      updatedCount === 0 && addedCount === 0 && removedCount === 0
+        ? `Planilha processada (${processedCount} linhas): nenhuma alteração, inclusão ou exclusão encontrada (total: ${reconciled.length} itens).`
+        : `Planilha processada (${processedCount} linhas): ${updatedCount} alterado(s), ${addedCount} novo(s) incluído(s) e ${removedCount} removido(s) (total: ${reconciled.length} itens).`;
 
     showToast(summaryMsg, 'success');
 
@@ -435,6 +435,7 @@ export default function App() {
       processedCount,
       updatedCount,
       addedCount,
+      removedCount,
       computadores: compCount,
       impressoras: impCount.length
     };
