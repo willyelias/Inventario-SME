@@ -51,8 +51,8 @@ import {
   isPrinterItem
 } from './utils/inventoryValidation';
 
-const CURRENT_DATA_VERSION = 'v8_2026_12_09';
-const STORAGE_KEY_ITEMS = 'inventario_ti_items_v8';
+const CURRENT_DATA_VERSION = 'v9_2026_12_10';
+const STORAGE_KEY_ITEMS = 'inventario_ti_items_v9';
 const STORAGE_KEY_DATA_VERSION = 'inventario_ti_data_version';
 const STORAGE_KEY_CONFIG = 'inventario_ti_sheets_config_v1';
 
@@ -139,7 +139,7 @@ export default function App() {
       if (user) {
         try {
           const cloudVersion = await getDatasetVersionFirestore();
-          if (cloudVersion !== CURRENT_DATA_VERSION) {
+          if (!cloudVersion || (!cloudVersion.startsWith('cloud_') && cloudVersion !== CURRENT_DATA_VERSION)) {
             await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
             await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
           }
@@ -211,7 +211,7 @@ export default function App() {
       if (!auth.currentUser) return;
       try {
         const cloudVersion = await getDatasetVersionFirestore();
-        if (cloudVersion !== CURRENT_DATA_VERSION) {
+        if (!cloudVersion || (!cloudVersion.startsWith('cloud_') && cloudVersion !== CURRENT_DATA_VERSION)) {
           await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
           await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
         }
@@ -225,13 +225,8 @@ export default function App() {
     const unsubscribe = subscribeToInventory(
       async (remoteItems) => {
         if (remoteItems.length > 0) {
-          const cloudVersion = await getDatasetVersionFirestore();
           const cleanItems = deduplicateInventory(remoteItems);
-          if (cloudVersion === CURRENT_DATA_VERSION) {
-            setItems(cleanItems);
-          } else {
-            setItems(INITIAL_INVENTORY_ITEMS);
-          }
+          setItems(cleanItems);
         } else if (isInitialLoad && INITIAL_INVENTORY_ITEMS.length > 0) {
           try {
             await batchSaveInventoryFirestore(INITIAL_INVENTORY_ITEMS);
@@ -420,8 +415,9 @@ export default function App() {
     // 2. Atualiza estado React imediatamente
     setItems(reconciled);
 
-    // 3. Limpa e regrava na nuvem (Firestore) para garantir persistência 100% limpa, sem duplicatas
+    // 3. Limpa e regrava na nuvem (Firestore) e marca versão como atualizada pela nuvem
     await resetInventoryFirestore(reconciled);
+    await setDatasetVersionFirestore(`cloud_${new Date().toISOString()}`);
 
     // 4. Notifica com resumo objetivo apenas do que foi alterado ou incluído
     const compCount = reconciled.filter((i) => !isPrinterItem(i)).length;
@@ -475,6 +471,7 @@ export default function App() {
       if (pulledItems.length > 0) {
         setItems(pulledItems);
         await resetInventoryFirestore(pulledItems);
+        await setDatasetVersionFirestore(`cloud_${new Date().toISOString()}`);
         showToast(`${pulledItems.length} registros importados da planilha e sincronizados no banco.`);
       } else {
         showToast('Nenhuma linha de dados encontrada na planilha central.', 'info');
