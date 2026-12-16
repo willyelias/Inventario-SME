@@ -51,8 +51,8 @@ import {
   isPrinterItem
 } from './utils/inventoryValidation';
 
-const CURRENT_DATA_VERSION = 'v11_2026_12_10';
-const STORAGE_KEY_ITEMS = 'inventario_ti_items_v11';
+const CURRENT_DATA_VERSION = 'v12_2026_12_16';
+const STORAGE_KEY_ITEMS = 'inventario_ti_items_v12';
 const STORAGE_KEY_DATA_VERSION = 'inventario_ti_data_version';
 const STORAGE_KEY_CONFIG = 'inventario_ti_sheets_config_v1';
 
@@ -139,7 +139,10 @@ export default function App() {
       if (user) {
         try {
           const cloudVersion = await getDatasetVersionFirestore();
-          if (!cloudVersion || (!cloudVersion.startsWith('cloud_') && cloudVersion !== CURRENT_DATA_VERSION)) {
+          const isNewerCloudUpload =
+            Boolean(cloudVersion?.startsWith('cloud_')) &&
+            cloudVersion!.slice(6) >= '2026-12-16T16:40:00.000Z';
+          if (!cloudVersion || (!isNewerCloudUpload && cloudVersion !== CURRENT_DATA_VERSION)) {
             await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
             await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
           }
@@ -211,7 +214,10 @@ export default function App() {
       if (!auth.currentUser) return;
       try {
         const cloudVersion = await getDatasetVersionFirestore();
-        if (!cloudVersion || (!cloudVersion.startsWith('cloud_') && cloudVersion !== CURRENT_DATA_VERSION)) {
+        const isNewerCloudUpload =
+          Boolean(cloudVersion?.startsWith('cloud_')) &&
+          cloudVersion!.slice(6) >= '2026-12-16T16:40:00.000Z';
+        if (!cloudVersion || (!isNewerCloudUpload && cloudVersion !== CURRENT_DATA_VERSION)) {
           await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
           await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
         }
