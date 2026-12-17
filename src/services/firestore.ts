@@ -118,8 +118,28 @@ export async function deleteInventoryItemFirestore(itemId: string): Promise<void
   }
 }
 
+function normalizeForFirestoreRules(item: InventoryItem): InventoryItem {
+  const termoUpper = String(item.termoAssinado || '').trim().toUpperCase();
+  const validTermo =
+    termoUpper === 'SIM' || termoUpper === 'PENDENTE' || termoUpper === 'NO'
+      ? (termoUpper as InventoryItem['termoAssinado'])
+      : 'NÃO';
+
+  return {
+    ...item,
+    itemNumber: Number(item.itemNumber) || 0,
+    setor: String(item.setor || '-').slice(0, 100),
+    serial: String(item.serial || '-').slice(0, 150),
+    marca: String(item.marca || '-').slice(0, 100),
+    modelo: String(item.modelo || '-').slice(0, 100),
+    responsavel: String(item.responsavel || '').slice(0, 200),
+    observacoes: String(item.observacoes || '').slice(0, 2000),
+    termoAssinado: validTermo
+  };
+}
+
 // Batch save multiple inventory items (e.g., seeding or Excel import)
-export async function batchSaveInventoryFirestore(items: InventoryItem[]): Promise<void> {
+export async function batchSaveInventoryFirestore(items: InventoryItem[], merge = true): Promise<void> {
   const path = 'inventory';
   try {
     // Firestore batches have max 500 operations
@@ -131,7 +151,8 @@ export async function batchSaveInventoryFirestore(items: InventoryItem[]): Promi
     for (const chunk of chunks) {
       const batch = writeBatch(db);
       chunk.forEach((item) => {
-        batch.set(doc(db, 'inventory', item.id), sanitizeForFirestore(item), { merge: true });
+        const normalized = normalizeForFirestoreRules(item);
+        batch.set(doc(db, 'inventory', normalized.id), sanitizeForFirestore(normalized), { merge });
       });
       await batch.commit();
     }
@@ -164,21 +185,22 @@ export async function getSettingsFirestore(): Promise<GoogleSheetConfig | null> 
   }
 }
 
-// Clear and replace all inventory items in Firestore
+// Safely replace all inventory items in Firestore (write new items first, then remove stale IDs)
 export async function resetInventoryFirestore(newItems: InventoryItem[]): Promise<void> {
   const path = 'inventory';
   try {
     const snap = await getDocs(collection(db, path));
-    const docs = snap.docs;
+    const newIds = new Set(newItems.map((i) => i.id));
+    const staleDocs = snap.docs.filter((d) => !newIds.has(d.id));
 
-    for (let i = 0; i < docs.length; i += 400) {
-      const chunk = docs.slice(i, i + 400);
+    await batchSaveInventoryFirestore(newItems, false);
+
+    for (let i = 0; i < staleDocs.length; i += 400) {
+      const chunk = staleDocs.slice(i, i + 400);
       const batch = writeBatch(db);
       chunk.forEach((d) => batch.delete(d.ref));
       await batch.commit();
     }
-
-    await batchSaveInventoryFirestore(newItems);
   } catch (error) {
     handleFirestoreError(error, OperationType.WRITE, path);
   }

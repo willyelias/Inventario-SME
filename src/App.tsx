@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { doc, getDocFromServer } from 'firebase/firestore';
 import { InventoryItem, GoogleSheetConfig, SyncStatus } from './types/inventory';
 import { INITIAL_INVENTORY_ITEMS } from './data/initialData';
@@ -132,11 +132,13 @@ export default function App() {
 
   // Admin Authentication State (synced with Firebase Auth)
   const [isAdminLoggedIn, setIsAdminLoggedIn] = useState<boolean>(() => isAdminAuthenticated());
+  const isCloudSyncingRef = useRef(false);
 
   useEffect(() => {
     const unsubscribeAuth = onAuthStateChanged(auth, async (user) => {
       setIsAdminLoggedIn(Boolean(user));
-      if (user) {
+      if (user && !isCloudSyncingRef.current) {
+        isCloudSyncingRef.current = true;
         try {
           const cloudVersion = await getDatasetVersionFirestore();
           const isNewerCloudUpload =
@@ -148,6 +150,8 @@ export default function App() {
           }
         } catch (e) {
           console.warn('Aviso ao sincronizar nova versão com o Firestore:', e);
+        } finally {
+          isCloudSyncingRef.current = false;
         }
       }
     });
@@ -206,27 +210,9 @@ export default function App() {
     testConnection();
   }, []);
 
-  // Realtime Firestore Subscription & Version check
+  // Realtime Firestore Subscription
   useEffect(() => {
     let isInitialLoad = true;
-
-    async function checkAndSyncCloud() {
-      if (!auth.currentUser) return;
-      try {
-        const cloudVersion = await getDatasetVersionFirestore();
-        const isNewerCloudUpload =
-          Boolean(cloudVersion?.startsWith('cloud_')) &&
-          cloudVersion!.slice(6) >= '2026-12-16T16:40:00.000Z';
-        if (!cloudVersion || (!isNewerCloudUpload && cloudVersion !== CURRENT_DATA_VERSION)) {
-          await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
-          await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
-        }
-      } catch (e) {
-        console.warn('Aviso na checagem de versão na nuvem:', e);
-      }
-    }
-
-    checkAndSyncCloud();
 
     const unsubscribe = subscribeToInventory(
       async (remoteItems) => {
@@ -408,6 +394,10 @@ export default function App() {
 
   // Import directly from .xlsx file (Opção B)
   const handleImportXlsxFile = async (file: File) => {
+    if (!auth.currentUser) {
+      throw new Error('Sessão de administrador expirada. Faça login novamente antes de importar a planilha.');
+    }
+
     const arrayBuffer = await file.arrayBuffer();
     const { items: importedItems } = parseXlsxBuffer(arrayBuffer, items);
 
@@ -418,12 +408,18 @@ export default function App() {
     // 1. Reconciliação inteligente: Atualiza alterados, inclui novos e remove os ausentes na planilha
     const { reconciled, processedCount, updatedCount, addedCount, removedCount } = reconcileInventory(items, importedItems);
 
-    // 2. Atualiza estado React imediatamente
-    setItems(reconciled);
-
-    // 3. Limpa e regrava na nuvem (Firestore) e marca versão como atualizada pela nuvem
+    // 2. Grava na nuvem (Firestore) e atualiza a versão ANTES de confirmar na tela
     await resetInventoryFirestore(reconciled);
     await setDatasetVersionFirestore(`cloud_${new Date().toISOString()}`);
+
+    // 3. Atualiza estado React e cache local imediatamente
+    setItems(reconciled);
+    try {
+      localStorage.setItem(STORAGE_KEY_DATA_VERSION, CURRENT_DATA_VERSION);
+      localStorage.setItem(STORAGE_KEY_ITEMS, JSON.stringify(reconciled));
+    } catch (e) {
+      console.warn('Falha ao atualizar cache local após importação:', e);
+    }
 
     // 4. Notifica com resumo objetivo apenas do que foi alterado ou incluído
     const compCount = reconciled.filter((i) => !isPrinterItem(i)).length;
