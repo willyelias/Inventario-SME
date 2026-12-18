@@ -51,8 +51,8 @@ import {
   isPrinterItem
 } from './utils/inventoryValidation';
 
-const CURRENT_DATA_VERSION = 'v14_2026_12_18';
-const STORAGE_KEY_ITEMS = 'inventario_ti_items_v14';
+const CURRENT_DATA_VERSION = 'v15_2026_12_18';
+const STORAGE_KEY_ITEMS = 'inventario_ti_items_v15';
 const STORAGE_KEY_DATA_VERSION = 'inventario_ti_data_version';
 const STORAGE_KEY_CONFIG = 'inventario_ti_sheets_config_v1';
 
@@ -143,7 +143,7 @@ export default function App() {
           const cloudVersion = await getDatasetVersionFirestore();
           const isNewerCloudUpload =
             Boolean(cloudVersion?.startsWith('cloud_')) &&
-            cloudVersion!.slice(6) >= '2026-12-18T15:27:00.000Z';
+            cloudVersion!.slice(6) >= '2026-12-18T15:30:00.000Z';
           if (!cloudVersion || (!isNewerCloudUpload && cloudVersion !== CURRENT_DATA_VERSION)) {
             await resetInventoryFirestore(INITIAL_INVENTORY_ITEMS);
             await setDatasetVersionFirestore(CURRENT_DATA_VERSION);
